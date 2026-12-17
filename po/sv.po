@@ -1,15 +1,15 @@
 # Swedish translation for amberol.
-# Copyright © 2022, 2023 amberol's COPYRIGHT HOLDER
+# Copyright © 2022-2026 amberol's COPYRIGHT HOLDER
 # This file is distributed under the same license as the amberol package.
-# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2022, 2023.
+# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2022, 2023, 2024, 2025, 2026.
 # Luna Jernberg <droidbittin@gmail.com>, 2022, 2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: amberol main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/issues\n"
-"POT-Creation-Date: 2023-04-26 13:27+0000\n"
-"PO-Revision-Date: 2023-04-28 01:47+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/-/issues/\n"
+"POT-Creation-Date: 2026-03-29 14:16+0000\n"
+"PO-Revision-Date: 2026-03-29 21:32+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -17,27 +17,27 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.8\n"
 
-#: data/io.bassi.Amberol.desktop.in.in:3
-#: data/io.bassi.Amberol.appdata.xml.in.in:6
+#: data/io.bassi.Amberol.desktop.in.in:2
+#: data/io.bassi.Amberol.metainfo.xml.in.in:6
 msgid "Amberol"
 msgstr "Amberol"
 
-#: data/io.bassi.Amberol.desktop.in.in:4
+#: data/io.bassi.Amberol.desktop.in.in:3
 msgid "Music Player"
 msgstr "Musikspelare"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/io.bassi.Amberol.desktop.in.in:12
+#: data/io.bassi.Amberol.desktop.in.in:11
 msgid "music;player;media;audio;playlist;"
 msgstr "musik;spelare;media;audio;spellista;"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:7
+#: data/io.bassi.Amberol.metainfo.xml.in.in:7
 msgid "Plays music, and nothing else"
 msgstr "Spelar upp musik helt enkelt"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:9
+#: data/io.bassi.Amberol.metainfo.xml.in.in:9
 msgid ""
 "Amberol is a music player with no delusions of grandeur. If you just want to "
 "play music available on your local system then Amberol is the music player "
@@ -46,282 +46,299 @@ msgstr ""
 "Amberol är en musikspelare utan storhetsvansinne. Om du helt enkelt vill "
 "spela upp musik på ditt system så är Amberol musikspelaren för dig."
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:14
+#: data/io.bassi.Amberol.metainfo.xml.in.in:14
 msgid "Current features:"
 msgstr "Funktioner:"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:16
+#: data/io.bassi.Amberol.metainfo.xml.in.in:16
 msgid "adaptive UI"
 msgstr "adaptivt användargränssnitt"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:17
+#: data/io.bassi.Amberol.metainfo.xml.in.in:17
 msgid "UI recoloring using the album art"
 msgstr "färgändring av användargränssnittet enligt albumgrafiken"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:18
+#: data/io.bassi.Amberol.metainfo.xml.in.in:18
 msgid "drag and drop support to queue songs"
 msgstr "stöd för att dra och släppa för att lägga låtar i kö"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:19
+#: data/io.bassi.Amberol.metainfo.xml.in.in:19
 msgid "shuffle and repeat"
 msgstr "blanda och upprepa"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:20
+#: data/io.bassi.Amberol.metainfo.xml.in.in:20
 msgid "MPRIS integration"
 msgstr "MPRIS-integration"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:42
+#: data/io.bassi.Amberol.metainfo.xml.in.in:48
 msgid "Emmanuele Bassi"
 msgstr "Emmanuele Bassi"
 
-#: src/audio/inhibit_controller.rs:40
-msgid "Playback in progress"
-msgstr "Uppspelning pågår"
-
-#: src/audio/song.rs:325
-msgid "Unknown artist"
-msgstr "Okänd artist"
-
-#: src/audio/song.rs:332
-msgid "Unknown title"
-msgstr "Okänd titel"
-
-#: src/audio/song.rs:339
-msgid "Unknown album"
-msgstr "Okänt album"
-
-#: src/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Allmänt"
-
-#: src/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Toggle primary menu"
-msgstr "Visa/dölj primär meny"
-
-#: src/gtk/help-overlay.ui:20
-msgctxt "shortcut window"
-msgid "Copy song details to the clipboard"
-msgstr "Kopiera låtdetaljer till urklipp"
-
-#: src/gtk/help-overlay.ui:26
-msgctxt "shortcut window"
-msgid "Show shortcuts"
-msgstr "Visa kortkommandon"
-
-#: src/gtk/help-overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Avsluta"
-
-#: src/gtk/help-overlay.ui:40
-msgctxt "shortcut window"
-msgid "Playlist"
-msgstr "Spellista"
-
-#: src/gtk/help-overlay.ui:43
-msgctxt "shortcut window"
-msgid "Add a song to the playlist"
-msgstr "Lägg till en låt till spellistan"
-
-#: src/gtk/help-overlay.ui:49
-msgctxt "shortcut window"
-msgid "Add a folder to the playlist"
-msgstr "Lägg till en mapp till spellistan"
-
-#: src/gtk/help-overlay.ui:55
-msgctxt "shortcut window"
-msgid "Clear the playlist"
-msgstr "Töm spellistan"
-
-#: src/gtk/help-overlay.ui:61
-msgctxt "shortcut window"
-msgid "Toggle the playlist pane"
-msgstr "Visa/dölj spellistepanelen"
-
-#: src/gtk/help-overlay.ui:67
-msgctxt "shortcut window"
-msgid "Toggle shuffling songs"
-msgstr "Växla blandning av låtar"
-
-#: src/gtk/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Playback"
-msgstr "Uppspelning"
-
-#: src/gtk/help-overlay.ui:78
-msgctxt "shortcut window"
-msgid "Toggle play/pause"
-msgstr "Växla uppspelning/paus"
-
-#: src/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Previous song"
-msgstr "Föregående låt"
-
-#: src/gtk/help-overlay.ui:90
-msgctxt "shortcut window"
-msgid "Next song"
-msgstr "Nästa låt"
-
-#: src/gtk/help-overlay.ui:96
-msgctxt "shortcut window"
-msgid "Seek backwards in the current song"
-msgstr "Spola bakåt i aktuell låt"
-
-#: src/gtk/help-overlay.ui:102
-msgctxt "shortcut window"
-msgid "Seek forward in the current song"
-msgstr "Spola framåt i aktuell låt"
-
-#: src/gtk/playback-control.ui:21
+#: src/gtk/playback-control.blp:21
 msgid "Play the Previous Song"
 msgstr "Spela upp föregående låt"
 
-#: src/gtk/playback-control.ui:26
+#: src/gtk/playback-control.blp:28
 msgctxt "a11y"
 msgid "Skip backwards"
 msgstr "Hoppa bakåt"
 
-#: src/gtk/playback-control.ui:35
+#: src/gtk/playback-control.blp:36
 msgid "Toggle Play"
 msgstr "Spela upp/pausa"
 
-#: src/gtk/playback-control.ui:41
+#: src/gtk/playback-control.blp:44
 msgctxt "a11y"
 msgid "Toggle play"
 msgstr "Spela upp/pausa"
 
-#: src/gtk/playback-control.ui:50
+#: src/gtk/playback-control.blp:52
 msgid "Play the Next Song"
 msgstr "Spela upp nästa låt"
 
-#: src/gtk/playback-control.ui:55
+#: src/gtk/playback-control.blp:59
 msgctxt "a11y"
 msgid "Skip forward"
 msgstr "Hoppa framåt"
 
-#: src/gtk/playback-control.ui:78
+#: src/gtk/playback-control.blp:79
 msgid "Toggle Playlist"
 msgstr "Visa/dölj spellista"
 
-#: src/gtk/playback-control.ui:83
+#: src/gtk/playback-control.blp:86
 msgctxt "a11y"
 msgid "Toggle playlist"
 msgstr "Visa/dölj spellista"
 
-#: src/gtk/playback-control.ui:92
+#: src/gtk/playback-control.blp:94
 msgid "Shuffle the Playlist"
 msgstr "Blanda spellistan"
 
-#: src/gtk/playback-control.ui:94
+#: src/gtk/playback-control.blp:97
 msgctxt "a11y"
 msgid "Shuffle"
 msgstr "Blanda"
 
-#: src/gtk/playback-control.ui:113 src/playback_control.rs:114
+#: src/gtk/playback-control.blp:116
 msgid "Enable Repeat"
 msgstr "Aktivera upprepning"
 
-#: src/gtk/playback-control.ui:118
+#: src/gtk/playback-control.blp:123
 msgctxt "a11y"
 msgid "Repeat"
 msgstr "Upprepa"
 
-#: src/gtk/playback-control.ui:129
+#: src/gtk/playback-control.blp:133
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
-#: src/gtk/playback-control.ui:135
+#: src/gtk/playback-control.blp:141
 msgctxt "a11y"
 msgid "Primary menu"
 msgstr "Primär meny"
 
-#: src/gtk/playback-control.ui:151
+#: src/gtk/playback-control.blp:152
 msgid "Copy"
 msgstr "Kopiera"
 
-#: src/gtk/playback-control.ui:157
+#: src/gtk/playback-control.blp:157
+msgid "Open Directory"
+msgstr "Öppna katalog"
+
+#: src/gtk/playback-control.blp:164
 msgid "Add _Song"
 msgstr "Lägg _till låt"
 
-#: src/gtk/playback-control.ui:161
+#: src/gtk/playback-control.blp:169
 msgid "Add _Folder"
 msgstr "Lägg till _mapp"
 
-#: src/gtk/playback-control.ui:165
+#: src/gtk/playback-control.blp:174
 msgid "Clear"
 msgstr "Töm"
 
-#: src/gtk/playback-control.ui:171
+#: src/gtk/playback-control.blp:181
 msgid "_Match Cover Art"
 msgstr "_Matcha omslagsgrafik"
 
-#: src/gtk/playback-control.ui:175
+#: src/gtk/playback-control.blp:186
 msgid "_Background Playback"
 msgstr "Uppspelning i _bakgrunden"
 
-#: src/gtk/playback-control.ui:181
+#: src/gtk/playback-control.blp:193
 msgid "_ReplayGain"
 msgstr "_ReplayGain"
 
-#: src/gtk/playback-control.ui:183
+#: src/gtk/playback-control.blp:196
 msgctxt "replaygain-menu"
 msgid "_Album"
 msgstr "_Album"
 
-#: src/gtk/playback-control.ui:188
+#: src/gtk/playback-control.blp:202
 msgctxt "replaygain-menu"
 msgid "_Song"
 msgstr "_Låt"
 
-#: src/gtk/playback-control.ui:193
+#: src/gtk/playback-control.blp:208
 msgctxt "replaygain-menu"
 msgid "_Disabled"
 msgstr "_Inaktiverad"
 
-#: src/gtk/playback-control.ui:201
+#: src/gtk/playback-control.blp:217
 msgid "_Keyboard Shortcuts"
 msgstr "_Tangentbordsgenvägar"
 
-#: src/gtk/playback-control.ui:205
+#: src/gtk/playback-control.blp:222
 msgid "_About Amberol"
 msgstr "_Om Amberol"
 
-#: src/gtk/playback-control.ui:209
+#: src/gtk/playback-control.blp:227
 msgid "_Quit"
 msgstr "A_vsluta"
 
-#: src/gtk/playlist-view.ui:19
-msgid "Playlist"
-msgstr "Spellista"
-
-#: src/gtk/playlist-view.ui:49
+#: src/gtk/playlist-view.blp:16
 msgid "Search Songs in the Playlist"
 msgstr "Sök låtar i spellistan"
 
-#: src/gtk/playlist-view.ui:61
-msgid "Select Songs in the Playlist"
-msgstr "Välj låtar i spellistan"
+#: src/gtk/playlist-view.blp:25
+msgid "Playlist"
+msgstr "Spellista"
 
-#: src/gtk/playlist-view.ui:74
+#: src/gtk/playlist-view.blp:47
 msgid "Close the Playlist"
 msgstr "Stäng spellistan"
 
-#: src/gtk/playlist-view.ui:135
+#: src/gtk/playlist-view.blp:55
+msgid "Select Songs in the Playlist"
+msgstr "Välj låtar i spellistan"
+
+#: src/gtk/playlist-view.blp:62
+msgid "Search songs"
+msgstr "Sök låtar"
+
+#: src/gtk/playlist-view.blp:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "Sök"
+
+#: src/gtk/playlist-view.blp:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "Skriv för att söka låtar"
+
+#: src/gtk/playlist-view.blp:110
 msgid "Select All Songs"
 msgstr "Markera alla låtar"
 
-#: src/gtk/playlist-view.ui:148
+#: src/gtk/playlist-view.blp:123
 msgid "Remove Selected Songs"
 msgstr "Ta bort markerade låtar"
 
-#: src/gtk/window.ui:12
+#: src/gtk/queue-row.blp:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "Inget omslag tillgängligt"
+
+#: src/gtk/queue-row.blp:81
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "Spelar just nu"
+
+#: src/gtk/shortcuts-dialog.blp:10
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Allmänt"
+
+#: src/gtk/shortcuts-dialog.blp:13
+msgctxt "shortcut window"
+msgid "Toggle primary menu"
+msgstr "Visa/dölj primär meny"
+
+#: src/gtk/shortcuts-dialog.blp:18
+msgctxt "shortcut window"
+msgid "Copy song details to the clipboard"
+msgstr "Kopiera låtdetaljer till urklipp"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Show shortcuts"
+msgstr "Visa kortkommandon"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Avsluta"
+
+#: src/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "Playlist"
+msgstr "Spellista"
+
+#: src/gtk/shortcuts-dialog.blp:37
+msgctxt "shortcut window"
+msgid "Add a song to the playlist"
+msgstr "Lägg till en låt till spellistan"
+
+#: src/gtk/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Add a folder to the playlist"
+msgstr "Lägg till en mapp till spellistan"
+
+#: src/gtk/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Clear the playlist"
+msgstr "Töm spellistan"
+
+#: src/gtk/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Toggle the playlist pane"
+msgstr "Visa/dölj spellistepanelen"
+
+#: src/gtk/shortcuts-dialog.blp:57
+msgctxt "shortcut window"
+msgid "Search the playlist"
+msgstr "Sök i spellistan"
+
+#: src/gtk/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Toggle shuffling songs"
+msgstr "Växla blandning av låtar"
+
+#: src/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Uppspelning"
+
+#: src/gtk/shortcuts-dialog.blp:71
+msgctxt "shortcut window"
+msgid "Toggle play/pause"
+msgstr "Växla uppspelning/paus"
+
+#: src/gtk/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Previous song"
+msgstr "Föregående låt"
+
+#: src/gtk/shortcuts-dialog.blp:81
+msgctxt "shortcut window"
+msgid "Next song"
+msgstr "Nästa låt"
+
+#: src/gtk/shortcuts-dialog.blp:86
+msgctxt "shortcut window"
+msgid "Seek backwards in the current song"
+msgstr "Spola bakåt i aktuell låt"
+
+#: src/gtk/shortcuts-dialog.blp:91
+msgctxt "shortcut window"
+msgid "Seek forward in the current song"
+msgstr "Spola framåt i aktuell låt"
+
+#: src/gtk/window.blp:15
 msgid "Drop a song to add it to the playlist"
 msgstr "Släpp en låt för att lägga till den till spellistan"
 
-#: src/gtk/window.ui:49
+#: src/gtk/window.blp:39
 msgid ""
 "Select a file or a folder, or drag files from your file manager to the "
 "application window to add songs to the playlist"
@@ -329,30 +346,30 @@ msgstr ""
 "Välj en fil eller mapp, eller dra filer från din filhanterare till "
 "programfönstret för att lägga till låtar till spellistan"
 
-#: src/gtk/window.ui:58
+#: src/gtk/window.blp:48
 msgid "Restore Playlist"
 msgstr "Återställ spellista"
 
-#: src/gtk/window.ui:68
+#: src/gtk/window.blp:58
 msgid "Add Folder"
 msgstr "Lägg till mapp"
 
-#: src/gtk/window.ui:77
+#: src/gtk/window.blp:67
 msgid "Add Song"
 msgstr "Lägg till låt"
 
-#: src/gtk/window.ui:161
+#: src/gtk/window.blp:128
 msgctxt "a11y"
 msgid "Elapsed time"
 msgstr "Åtgången tid"
 
-#: src/gtk/window.ui:173
+#: src/gtk/window.blp:142
 msgctxt "a11y"
 msgid "Remaining time"
 msgstr "Återstående tid"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/application.rs:228
+#: src/application.rs:243
 msgid "translator-credits"
 msgstr ""
 "Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
@@ -361,86 +378,102 @@ msgstr ""
 "Skicka synpunkter på översättningen till\n"
 "<tp-sv@listor.tp-sv.se>."
 
-#: src/application.rs:240
+#: src/application.rs:255
 msgid "Amberol needs to run in the background to play music"
 msgstr "Amberol behöver köras i bakgrunden för att spela upp musik"
 
-#: src/playback_control.rs:118
+#: src/audio/inhibit_controller.rs:40
+msgid "Playback in progress"
+msgstr "Uppspelning pågår"
+
+#: src/audio/song.rs:339
+msgid "Unknown artist"
+msgstr "Okänd artist"
+
+#: src/audio/song.rs:346
+msgid "Unknown title"
+msgstr "Okänd titel"
+
+#: src/audio/song.rs:353
+msgid "Unknown album"
+msgstr "Okänt album"
+
+#: src/cover_picture.rs:75
+msgid "Cover image"
+msgstr "Omslagsbild"
+
+#: src/playback_control.rs:115
+msgid "Do Not Repeat"
+msgstr "Upprepa inte"
+
+#: src/playback_control.rs:119
 msgid "Repeat All Songs"
 msgstr "Upprepa alla låtar"
 
-#: src/playback_control.rs:122
+#: src/playback_control.rs:123
 msgid "Repeat the Current Song"
 msgstr "Upprepa den aktuella låten"
 
-#: src/window.rs:438
-msgid "_Add Song"
-msgstr "_Lägg till låt"
-
-#: src/window.rs:439 src/window.rs:479
-msgid "_Cancel"
-msgstr "A_vbryt"
-
-#: src/window.rs:441
-msgid "Open File"
-msgstr "Öppna fil"
-
-#: src/window.rs:448
+#: src/window.rs:149
 msgid "Audio files"
 msgstr "Ljudfiler"
 
-#: src/window.rs:457 src/window.rs:1393
+#: src/window.rs:159
+msgid "_Add Song"
+msgstr "_Lägg till låt"
+
+#: src/window.rs:163
+msgid "Open File"
+msgstr "Öppna fil"
+
+#: src/window.rs:168 src/window.rs:190 src/window.rs:1487
 msgid "Unable to access files"
 msgstr "Kunde inte komma åt filer"
 
-#: src/window.rs:478
+#: src/window.rs:182
 msgid "_Add Folder"
 msgstr "_Lägg till mapp"
 
-#: src/window.rs:481
+#: src/window.rs:185
 msgid "Open Folder"
 msgstr "Öppna mapp"
 
-#: src/window.rs:492
-msgid "Unable to access folders"
-msgstr "Kunde inte komma åt mappar"
-
-#: src/window.rs:510
+#: src/window.rs:512
 msgid "No available song found"
 msgstr "Ingen tillgänglig låt hittades"
 
-#: src/window.rs:567
+#: src/window.rs:574
 msgid "No songs found"
 msgstr "Inga låtar hittades"
 
-#: src/window.rs:597
+#: src/window.rs:607
 msgid "Added a new song"
 msgstr "Lade till en ny låt"
 
-#: src/window.rs:598
+#: src/window.rs:608
 msgid "Play"
 msgstr "Spela upp"
 
 #. Translators: the `{}` must be left unmodified;
 #. it will be expanded to the number of songs added
 #. to the playlist
-#: src/window.rs:607
+#: src/window.rs:617
 msgid "Added one song"
 msgid_plural "Added {} songs"
 msgstr[0] "Lade till en låt"
 msgstr[1] "Lade till {} låtar"
 
-#: src/window.rs:1157
+#: src/window.rs:1247
 msgid "Unable to access dropped files"
 msgstr "Kunde inte komma åt släppta filer"
 
-#: src/window.rs:1251
+#: src/window.rs:1341
 msgid "{} minute"
 msgid_plural "{} minutes"
 msgstr[0] "{} minut"
 msgstr[1] "{} minuter"
 
-#: src/window.rs:1262
+#: src/window.rs:1352
 msgid "{hours} hour {minutes} remaining"
 msgid_plural "{hours} hours {minutes} remaining"
 msgstr[0] "{hours} timme {minutes} kvarstår"
@@ -449,19 +482,19 @@ msgstr[1] "{hours} timmar {minutes} kvarstår"
 #. Translators: the '{}' must be left unmodified, and
 #. it will be replaced by the number of minutes remaining
 #. in the playlist
-#: src/window.rs:1272
+#: src/window.rs:1362
 msgid "{} minute remaining"
 msgid_plural "{} minutes remaining"
 msgstr[0] "{} minut kvarstår"
 msgstr[1] "{} minuter kvarstår"
 
-#: src/window.rs:1372
+#: src/window.rs:1466
 msgid "No song selected"
 msgstr "Ingen låt markerad"
 
 #. Translators: The '{}' must be left unmodified, and
 #. it is expanded to the number of songs selected
-#: src/window.rs:1377
+#: src/window.rs:1471
 msgid "{} song selected"
 msgid_plural "{} songs selected"
 msgstr[0] "{} låt markerad"
@@ -470,9 +503,16 @@ msgstr[1] "{} låtar markerade"
 #. Translators: `{title}` and `{artist}` must be left
 #. untranslated; they will expand to the title and
 #. artist of the currently playing song, respectively
-#: src/window.rs:1431
+#: src/window.rs:1527
 msgid "Currently playing “{title}” by “{artist}”"
 msgstr "Spelar nu ”{title}” av ”{artist}”"
+
+#: src/window.rs:1564
+msgid "Unable to open folder"
+msgstr "Kunde inte öppna mapp"
+
+#~ msgid "_Cancel"
+#~ msgstr "A_vbryt"
 
 #~ msgid "_Track"
 #~ msgstr "_Spår"

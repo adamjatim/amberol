@@ -2,13 +2,13 @@
 # Copyright (C) 2022 amberol's COPYRIGHT HOLDER
 # This file is distributed under the same license as the amberol package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2022, 2023.
+# Yuri Chornoivan <yurchor@ukr.net>, 2022, 2023, 2024, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: amberol main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/issues\n"
-"POT-Creation-Date: 2023-04-24 22:31+0000\n"
-"PO-Revision-Date: 2023-04-25 22:59+0300\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/-/issues/\n"
+"POT-Creation-Date: 2026-03-29 14:16+0000\n"
+"PO-Revision-Date: 2026-03-30 21:46+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -17,29 +17,30 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 23.04.3\n"
 
-#: data/io.bassi.Amberol.desktop.in.in:3
-#: data/io.bassi.Amberol.appdata.xml.in.in:6
+#: data/io.bassi.Amberol.desktop.in.in:2
+#: data/io.bassi.Amberol.metainfo.xml.in.in:6
 msgid "Amberol"
 msgstr "Амберол"
 
-#: data/io.bassi.Amberol.desktop.in.in:4
+#: data/io.bassi.Amberol.desktop.in.in:3
 msgid "Music Player"
 msgstr "Програвач музики"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/io.bassi.Amberol.desktop.in.in:12
+#: data/io.bassi.Amberol.desktop.in.in:11
 msgid "music;player;media;audio;playlist;"
 msgstr ""
-"music;player;media;audio;playlist;музика;звук;програвач;мультимедіа;звук;"
-"список відтворення;відтворення;"
+"music;player;media;audio;playlist;музика;звук;програвач;мультимедіа;звук;спис"
+"ок "
+"відтворення;відтворення;"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:7
+#: data/io.bassi.Amberol.metainfo.xml.in.in:7
 msgid "Plays music, and nothing else"
 msgstr "Відтворює музику, нічого більше"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:9
+#: data/io.bassi.Amberol.metainfo.xml.in.in:9
 msgid ""
 "Amberol is a music player with no delusions of grandeur. If you just want to "
 "play music available on your local system then Amberol is the music player "
@@ -49,287 +50,303 @@ msgstr ""
 "грандіозність. Якщо вам потрібно лише відтворити вашу музику у вашій "
 "локальній системі, «Амберол» — саме той програвач, який вам потрібен."
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:14
+#: data/io.bassi.Amberol.metainfo.xml.in.in:14
 msgid "Current features:"
 msgstr "Поточні можливості:"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:16
+#: data/io.bassi.Amberol.metainfo.xml.in.in:16
 msgid "adaptive UI"
 msgstr "адаптивний інтерфейс користувача"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:17
+#: data/io.bassi.Amberol.metainfo.xml.in.in:17
 msgid "UI recoloring using the album art"
 msgstr "перефарбовування інтерфейсу на основі обкладинки альбому"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:18
+#: data/io.bassi.Amberol.metainfo.xml.in.in:18
 msgid "drag and drop support to queue songs"
 msgstr ""
 "підтримка перетягування зі скиданням для створення черги відтворення "
 "композицій"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:19
+#: data/io.bassi.Amberol.metainfo.xml.in.in:19
 msgid "shuffle and repeat"
 msgstr "перемішування і повторення"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:20
+#: data/io.bassi.Amberol.metainfo.xml.in.in:20
 msgid "MPRIS integration"
 msgstr "Інтеграція із MPRIS"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:42
+#: data/io.bassi.Amberol.metainfo.xml.in.in:48
 msgid "Emmanuele Bassi"
 msgstr "Emmanuele Bassi"
 
-#: src/audio/inhibit_controller.rs:40
-msgid "Playback in progress"
-msgstr "Відбувається відтворення"
-
-#: src/audio/song.rs:325
-msgid "Unknown artist"
-msgstr "Невідомий виконавець"
-
-#: src/audio/song.rs:332
-msgid "Unknown title"
-msgstr "Невідома назва"
-
-#: src/audio/song.rs:339
-msgid "Unknown album"
-msgstr "Невідомий альбом"
-
-#: src/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Загальне"
-
-#: src/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Toggle primary menu"
-msgstr "Увімкнути або вимкнути основне меню"
-
-#: src/gtk/help-overlay.ui:20
-msgctxt "shortcut window"
-msgid "Copy song details to the clipboard"
-msgstr "Скопіювати параметри композиції до буфера обміну"
-
-#: src/gtk/help-overlay.ui:26
-msgctxt "shortcut window"
-msgid "Show shortcuts"
-msgstr "Показати скорочення"
-
-#: src/gtk/help-overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Вийти з програми"
-
-#: src/gtk/help-overlay.ui:40
-msgctxt "shortcut window"
-msgid "Playlist"
-msgstr "Список відтворення"
-
-#: src/gtk/help-overlay.ui:43
-msgctxt "shortcut window"
-msgid "Add a song to the playlist"
-msgstr "Додати композицію до списку відтворення"
-
-#: src/gtk/help-overlay.ui:49
-msgctxt "shortcut window"
-msgid "Add a folder to the playlist"
-msgstr "Додати теку до списку відтворення"
-
-#: src/gtk/help-overlay.ui:55
-msgctxt "shortcut window"
-msgid "Clear the playlist"
-msgstr "Спорожнити список відтворення"
-
-#: src/gtk/help-overlay.ui:61
-msgctxt "shortcut window"
-msgid "Toggle the playlist pane"
-msgstr "Увімкнути або вимкнути панель списку відтворення"
-
-#: src/gtk/help-overlay.ui:67
-msgctxt "shortcut window"
-msgid "Toggle shuffling songs"
-msgstr "Увімкнути/Вимкнути перемішування композицій у списку"
-
-#: src/gtk/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Playback"
-msgstr "Відтворення"
-
-#: src/gtk/help-overlay.ui:78
-msgctxt "shortcut window"
-msgid "Toggle play/pause"
-msgstr "Перемкнути відтворення/призупинення"
-
-#: src/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Previous song"
-msgstr "Попередня композиція"
-
-#: src/gtk/help-overlay.ui:90
-msgctxt "shortcut window"
-msgid "Next song"
-msgstr "Наступна композиція"
-
-#: src/gtk/help-overlay.ui:96
-msgctxt "shortcut window"
-msgid "Seek backwards in the current song"
-msgstr "Позиціювання назад у поточній композиції"
-
-#: src/gtk/help-overlay.ui:102
-msgctxt "shortcut window"
-msgid "Seek forward in the current song"
-msgstr "Позиціювання вперед у поточній композиції"
-
-#: src/gtk/playback-control.ui:21
+#: src/gtk/playback-control.blp:21
 msgid "Play the Previous Song"
 msgstr "Відтворити попередню композицію"
 
-#: src/gtk/playback-control.ui:26
+#: src/gtk/playback-control.blp:28
 msgctxt "a11y"
 msgid "Skip backwards"
 msgstr "Перемотати назад"
 
-#: src/gtk/playback-control.ui:35
+#: src/gtk/playback-control.blp:36
 msgid "Toggle Play"
 msgstr "Увімкнути або вимкнути відтворення"
 
-#: src/gtk/playback-control.ui:41
+#: src/gtk/playback-control.blp:44
 msgctxt "a11y"
 msgid "Toggle play"
 msgstr "Увімкнути або вимкнути відтворення"
 
-#: src/gtk/playback-control.ui:50
+#: src/gtk/playback-control.blp:52
 msgid "Play the Next Song"
 msgstr "Відтворити наступну композицію"
 
-#: src/gtk/playback-control.ui:55
+#: src/gtk/playback-control.blp:59
 msgctxt "a11y"
 msgid "Skip forward"
 msgstr "Перемотати вперед"
 
-#: src/gtk/playback-control.ui:78
+#: src/gtk/playback-control.blp:79
 msgid "Toggle Playlist"
 msgstr "Перемкнути список відтворення"
 
-#: src/gtk/playback-control.ui:83
+#: src/gtk/playback-control.blp:86
 msgctxt "a11y"
 msgid "Toggle playlist"
 msgstr "Перемкнути список відтворення"
 
-#: src/gtk/playback-control.ui:92
+#: src/gtk/playback-control.blp:94
 msgid "Shuffle the Playlist"
 msgstr "Перемішати список відтворення"
 
-#: src/gtk/playback-control.ui:94
+#: src/gtk/playback-control.blp:97
 msgctxt "a11y"
 msgid "Shuffle"
 msgstr "Перемішати"
 
-#: src/gtk/playback-control.ui:113 src/playback_control.rs:114
+#: src/gtk/playback-control.blp:116
 msgid "Enable Repeat"
 msgstr "Увімкнути повторення"
 
-#: src/gtk/playback-control.ui:118
+#: src/gtk/playback-control.blp:123
 msgctxt "a11y"
 msgid "Repeat"
 msgstr "Повторити"
 
-#: src/gtk/playback-control.ui:129
+#: src/gtk/playback-control.blp:133
 msgid "Main Menu"
 msgstr "Головне меню"
 
-#: src/gtk/playback-control.ui:135
+#: src/gtk/playback-control.blp:141
 msgctxt "a11y"
 msgid "Primary menu"
 msgstr "Основне меню"
 
-#: src/gtk/playback-control.ui:151
+#: src/gtk/playback-control.blp:152
 msgid "Copy"
 msgstr "Копіювати"
 
-#: src/gtk/playback-control.ui:157
+#: src/gtk/playback-control.blp:157
+msgid "Open Directory"
+msgstr "Відкрити каталог"
+
+#: src/gtk/playback-control.blp:164
 msgid "Add _Song"
 msgstr "Додати _композицію"
 
-#: src/gtk/playback-control.ui:161
+#: src/gtk/playback-control.blp:169
 msgid "Add _Folder"
 msgstr "Додати _теку"
 
-#: src/gtk/playback-control.ui:165
+#: src/gtk/playback-control.blp:174
 msgid "Clear"
 msgstr "Очистити"
 
-#: src/gtk/playback-control.ui:171
+#: src/gtk/playback-control.blp:181
 msgid "_Match Cover Art"
 msgstr "_Колір обкладинки"
 
-#: src/gtk/playback-control.ui:175
+#: src/gtk/playback-control.blp:186
 msgid "_Background Playback"
 msgstr "_Фонове відтворення"
 
-#: src/gtk/playback-control.ui:181
+#: src/gtk/playback-control.blp:193
 msgid "_ReplayGain"
 msgstr "_Підсилення відтворення"
 
-#: src/gtk/playback-control.ui:183
-#| msgid "_Album"
+#: src/gtk/playback-control.blp:196
 msgctxt "replaygain-menu"
 msgid "_Album"
 msgstr "_Альбом"
 
-#: src/gtk/playback-control.ui:188
-#| msgid "Add _Song"
+#: src/gtk/playback-control.blp:202
 msgctxt "replaygain-menu"
 msgid "_Song"
 msgstr "_Композиція"
 
-#: src/gtk/playback-control.ui:193
+#: src/gtk/playback-control.blp:208
 msgctxt "replaygain-menu"
 msgid "_Disabled"
 msgstr "Ви_мкнено"
 
-#: src/gtk/playback-control.ui:201
+#: src/gtk/playback-control.blp:217
 msgid "_Keyboard Shortcuts"
 msgstr "_Клавіатурні скорочення"
 
-#: src/gtk/playback-control.ui:205
+#: src/gtk/playback-control.blp:222
 msgid "_About Amberol"
 msgstr "_Про «Амберол»"
 
-#: src/gtk/playback-control.ui:209
+#: src/gtk/playback-control.blp:227
 msgid "_Quit"
 msgstr "Ви_йти"
 
-#: src/gtk/playlist-view.ui:19
-msgid "Playlist"
-msgstr "Список відтворення"
-
-#: src/gtk/playlist-view.ui:49
+#: src/gtk/playlist-view.blp:16
 msgid "Search Songs in the Playlist"
 msgstr "Шукати композиції у списку відтворення"
 
-#: src/gtk/playlist-view.ui:61
-msgid "Select Songs in the Playlist"
-msgstr "Вибрати композиції у списку відтворення"
+#: src/gtk/playlist-view.blp:25
+msgid "Playlist"
+msgstr "Список відтворення"
 
-#: src/gtk/playlist-view.ui:74
+#: src/gtk/playlist-view.blp:47
 msgid "Close the Playlist"
 msgstr "Закрити список відтворення"
 
-#: src/gtk/playlist-view.ui:135
+#: src/gtk/playlist-view.blp:55
+msgid "Select Songs in the Playlist"
+msgstr "Вибрати композиції у списку відтворення"
+
+#: src/gtk/playlist-view.blp:62
+msgid "Search songs"
+msgstr "Шукати композиції"
+
+#: src/gtk/playlist-view.blp:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "Пошук"
+
+#: src/gtk/playlist-view.blp:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "Введіть щось для пошуку композицій"
+
+#: src/gtk/playlist-view.blp:110
 msgid "Select All Songs"
 msgstr "Позначити усі композиції"
 
-#: src/gtk/playlist-view.ui:148
+#: src/gtk/playlist-view.blp:123
 msgid "Remove Selected Songs"
 msgstr "Вилучити позначені композиції"
 
-#: src/gtk/window.ui:12
-#| msgid "Drop a song to add it to the queue"
+#: src/gtk/queue-row.blp:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "Немає доступних обкладинок"
+
+#: src/gtk/queue-row.blp:81
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "Триває відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:10
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Загальне"
+
+#: src/gtk/shortcuts-dialog.blp:13
+msgctxt "shortcut window"
+msgid "Toggle primary menu"
+msgstr "Увімкнути або вимкнути основне меню"
+
+#: src/gtk/shortcuts-dialog.blp:18
+msgctxt "shortcut window"
+msgid "Copy song details to the clipboard"
+msgstr "Скопіювати параметри композиції до буфера обміну"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Show shortcuts"
+msgstr "Показати скорочення"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Вийти з програми"
+
+#: src/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "Playlist"
+msgstr "Список відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:37
+msgctxt "shortcut window"
+msgid "Add a song to the playlist"
+msgstr "Додати композицію до списку відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Add a folder to the playlist"
+msgstr "Додати теку до списку відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Clear the playlist"
+msgstr "Спорожнити список відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Toggle the playlist pane"
+msgstr "Увімкнути або вимкнути панель списку відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:57
+#| msgctxt "shortcut window"
+#| msgid "Clear the playlist"
+msgctxt "shortcut window"
+msgid "Search the playlist"
+msgstr "Шукати список відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Toggle shuffling songs"
+msgstr "Увімкнути/Вимкнути перемішування композицій у списку"
+
+#: src/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Відтворення"
+
+#: src/gtk/shortcuts-dialog.blp:71
+msgctxt "shortcut window"
+msgid "Toggle play/pause"
+msgstr "Перемкнути відтворення/призупинення"
+
+#: src/gtk/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Previous song"
+msgstr "Попередня композиція"
+
+#: src/gtk/shortcuts-dialog.blp:81
+msgctxt "shortcut window"
+msgid "Next song"
+msgstr "Наступна композиція"
+
+#: src/gtk/shortcuts-dialog.blp:86
+msgctxt "shortcut window"
+msgid "Seek backwards in the current song"
+msgstr "Позиціювання назад у поточній композиції"
+
+#: src/gtk/shortcuts-dialog.blp:91
+msgctxt "shortcut window"
+msgid "Seek forward in the current song"
+msgstr "Позиціювання вперед у поточній композиції"
+
+#: src/gtk/window.blp:15
 msgid "Drop a song to add it to the playlist"
 msgstr "Скиньте композицію, щоб додати її до списку відтворення"
 
-#: src/gtk/window.ui:49
+#: src/gtk/window.blp:39
 msgid ""
 "Select a file or a folder, or drag files from your file manager to the "
 "application window to add songs to the playlist"
@@ -337,99 +354,116 @@ msgstr ""
 "Виберіть файл чи теку або перетягніть файли з вашої програми для керування "
 "файлами до вікна програми, щоб додати композиції до списку відтворення"
 
-#: src/gtk/window.ui:58
+#: src/gtk/window.blp:48
 msgid "Restore Playlist"
 msgstr "Відновити список відтворення"
 
-#: src/gtk/window.ui:68
+#: src/gtk/window.blp:58
 msgid "Add Folder"
 msgstr "Додати теку"
 
-#: src/gtk/window.ui:77
+#: src/gtk/window.blp:67
 msgid "Add Song"
 msgstr "Додати композицію"
 
-#: src/gtk/window.ui:161
+#: src/gtk/window.blp:128
 msgctxt "a11y"
 msgid "Elapsed time"
 msgstr "Час, що минув"
 
-#: src/gtk/window.ui:173
+#: src/gtk/window.blp:142
 msgctxt "a11y"
 msgid "Remaining time"
 msgstr "Час, що залишився"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/application.rs:227
+#: src/application.rs:243
 msgid "translator-credits"
 msgstr "Юрій Чорноіван <yurchor@ukr.net>, 2022"
 
-#: src/application.rs:239
+#: src/application.rs:255
 msgid "Amberol needs to run in the background to play music"
 msgstr "«Амберол» має бути запущено у фоновому режимі для відтворення музики"
 
-#: src/playback_control.rs:118
-#| msgid "Select All Songs"
+#: src/audio/inhibit_controller.rs:40
+msgid "Playback in progress"
+msgstr "Відбувається відтворення"
+
+#: src/audio/song.rs:339
+msgid "Unknown artist"
+msgstr "Невідомий виконавець"
+
+#: src/audio/song.rs:346
+msgid "Unknown title"
+msgstr "Невідома назва"
+
+#: src/audio/song.rs:353
+msgid "Unknown album"
+msgstr "Невідомий альбом"
+
+#: src/cover_picture.rs:75
+msgid "Cover image"
+msgstr "Зображення обкладинки"
+
+#: src/playback_control.rs:115
+#| msgctxt "a11y"
+#| msgid "Repeat"
+msgid "Do Not Repeat"
+msgstr "Не повторювати"
+
+#: src/playback_control.rs:119
 msgid "Repeat All Songs"
 msgstr "Повторити усі композиції"
 
-#: src/playback_control.rs:122
-#| msgid "Repeat the Current Track"
+#: src/playback_control.rs:123
 msgid "Repeat the Current Song"
 msgstr "Повторити поточну композицію"
 
-#: src/window.rs:403
-msgid "_Add Song"
-msgstr "_Додати композицію"
-
-#: src/window.rs:404 src/window.rs:444
-msgid "_Cancel"
-msgstr "_Скасувати"
-
-#: src/window.rs:406
-msgid "Open File"
-msgstr "Відкрити файл"
-
-#: src/window.rs:413
+#: src/window.rs:149
 msgid "Audio files"
 msgstr "файли звукових даних"
 
-#: src/window.rs:422 src/window.rs:1315
+#: src/window.rs:159
+msgid "_Add Song"
+msgstr "_Додати композицію"
+
+#: src/window.rs:163
+msgid "Open File"
+msgstr "Відкрити файл"
+
+#: src/window.rs:168 src/window.rs:190 src/window.rs:1487
 msgid "Unable to access files"
 msgstr "Не вдалося отримати доступ до файлів"
 
-#: src/window.rs:443
+#: src/window.rs:182
 msgid "_Add Folder"
 msgstr "_Додати теку"
 
-#: src/window.rs:446
+#: src/window.rs:185
 msgid "Open Folder"
 msgstr "Відкрити теку"
 
-#: src/window.rs:457
-msgid "Unable to access folders"
-msgstr "Не вдалося отримати доступ до тек"
-
-#: src/window.rs:475
+#: src/window.rs:512
 msgid "No available song found"
 msgstr "Не знайдено доступних композицій"
 
-#: src/window.rs:532
+#: src/window.rs:574
 msgid "No songs found"
 msgstr "Композицій не знайдено"
 
-#: src/window.rs:562
+#: src/window.rs:607
 msgid "Added a new song"
 msgstr "Додано нову композицію"
 
-#: src/window.rs:563
+#: src/window.rs:608
 msgid "Play"
 msgstr "Відтворити"
 
 #. Translators: the `{}` must be left unmodified;
 #. it will be expanded to the number of songs added
 #. to the playlist
-#: src/window.rs:572
+#: src/window.rs:617
+#, rust-format
 msgid "Added one song"
 msgid_plural "Added {} songs"
 msgstr[0] "Додано {} композицію"
@@ -437,11 +471,12 @@ msgstr[1] "Додано {} композиції"
 msgstr[2] "Додано {} композицій"
 msgstr[3] "Додано одну композицію"
 
-#: src/window.rs:1062
+#: src/window.rs:1247
 msgid "Unable to access dropped files"
 msgstr "Не вдалося отримати доступ до скинутих файлів"
 
-#: src/window.rs:1152
+#: src/window.rs:1341
+#, rust-format
 msgid "{} minute"
 msgid_plural "{} minutes"
 msgstr[0] "{} хвилина"
@@ -449,7 +484,8 @@ msgstr[1] "{} хвилини"
 msgstr[2] "{} хвилин"
 msgstr[3] "{} хвилина"
 
-#: src/window.rs:1163
+#: src/window.rs:1352
+#, rust-format
 msgid "{hours} hour {minutes} remaining"
 msgid_plural "{hours} hours {minutes} remaining"
 msgstr[0] "Лишилася {hours} година {minutes}"
@@ -460,7 +496,8 @@ msgstr[3] "Лишилася {hours} година {minutes}"
 #. Translators: the '{}' must be left unmodified, and
 #. it will be replaced by the number of minutes remaining
 #. in the playlist
-#: src/window.rs:1173
+#: src/window.rs:1362
+#, rust-format
 msgid "{} minute remaining"
 msgid_plural "{} minutes remaining"
 msgstr[0] "Лишилася {} хвилина"
@@ -468,13 +505,14 @@ msgstr[1] "Лишилося {} хвилини"
 msgstr[2] "Лишилося {} хвилин"
 msgstr[3] "Лишилася хвилина"
 
-#: src/window.rs:1295
+#: src/window.rs:1466
 msgid "No song selected"
 msgstr "Не вибрано композиції"
 
 #. Translators: The '{}' must be left unmodified, and
 #. it is expanded to the number of songs selected
-#: src/window.rs:1300
+#: src/window.rs:1471
+#, rust-format
 msgid "{} song selected"
 msgid_plural "{} songs selected"
 msgstr[0] "Вибрано {} композицію"
@@ -485,9 +523,17 @@ msgstr[3] "Вибрано {} композицію"
 #. Translators: `{title}` and `{artist}` must be left
 #. untranslated; they will expand to the title and
 #. artist of the currently playing song, respectively
-#: src/window.rs:1353
+#: src/window.rs:1527
+#, rust-format
 msgid "Currently playing “{title}” by “{artist}”"
 msgstr "Зараз відтворюємо «{title}», «{artist}»"
+
+#: src/window.rs:1564
+msgid "Unable to open folder"
+msgstr "Не вдалося відкрити теку"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Скасувати"
 
 #~ msgid "_Track"
 #~ msgstr "_Композиція"

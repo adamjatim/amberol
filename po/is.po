@@ -1,429 +1,483 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Sveinn í Felli <sv1@fellsnet.is>, 2022.
+# SPDX-FileCopyrightText: 2022, 2025 Sveinn í Felli <sv1@fellsnet.is>
+# SPDX-FileCopyrightText: 2025, 2026 Ingir <ingirafn@this.is>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/issues\n"
-"POT-Creation-Date: 2022-09-07 01:25+0000\n"
-"PO-Revision-Date: 2022-09-08 16:21+0000\n"
-"Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
-"Language-Team: Icelandic\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/-/issues/\n"
+"POT-Creation-Date: 2026-07-08 19:26+0000\n"
+"PO-Revision-Date: 2026-09-06 15:36+0000\n"
+"Last-Translator: Ingir <ingirafn@this.is>\n"
+"Language-Team: Icelandic <kde-i18n-doc@kde.org>\n"
 "Language: is\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 21.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
-#: data/io.bassi.Amberol.desktop.in.in:3
-#: data/io.bassi.Amberol.appdata.xml.in.in:6
+#: data/io.bassi.Amberol.desktop.in.in:2
+#: data/io.bassi.Amberol.metainfo.xml.in.in:6
 msgid "Amberol"
 msgstr "Amberol"
 
-#: data/io.bassi.Amberol.desktop.in.in:4
+#: data/io.bassi.Amberol.desktop.in.in:3
 msgid "Music Player"
 msgstr "Tónlistarspilari"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/io.bassi.Amberol.desktop.in.in:12
+#: data/io.bassi.Amberol.desktop.in.in:11
 msgid "music;player;media;audio;playlist;"
 msgstr "tónlist;spilari;margmiðlun;hljóð;spilun;spilunarlisti"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:7
+#: data/io.bassi.Amberol.metainfo.xml.in.in:7
 msgid "Plays music, and nothing else"
 msgstr "Spilar tónlist og ekkert annað"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:9
+#: data/io.bassi.Amberol.metainfo.xml.in.in:9
 msgid ""
 "Amberol is a music player with no delusions of grandeur. If you just want to "
 "play music available on your local system then Amberol is the music player "
 "you are looking for."
 msgstr ""
-"Amberol er tónlistarspilari án alls óþarfa. Ef þú ert bara að leita að"
-" spilara fyrir tónlist sem þú átt þegar á tölvunni þinni, þá er Amberol"
-" eitthvað fyrir þig."
+"Amberol er tónlistarspilari án alls óþarfa. Ef þú ert bara að leita að "
+"spilara fyrir tónlist sem þú átt þegar á tölvunni þinni, þá er Amberol "
+"eitthvað fyrir þig."
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:14
+#: data/io.bassi.Amberol.metainfo.xml.in.in:14
 msgid "Current features:"
 msgstr "Núverandi eiginleikar:"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:16
+#: data/io.bassi.Amberol.metainfo.xml.in.in:16
 msgid "adaptive UI"
 msgstr "Aðlaganlegt viðmót"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:17
+#: data/io.bassi.Amberol.metainfo.xml.in.in:17
 msgid "UI recoloring using the album art"
 msgstr "Endurlitun notandaviðmóts út frá umslagsmyndum"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:18
+#: data/io.bassi.Amberol.metainfo.xml.in.in:18
 msgid "drag and drop support to queue songs"
 msgstr "stuðningur við draga og sleppa lögum í biðröð"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:19
+#: data/io.bassi.Amberol.metainfo.xml.in.in:19
 msgid "shuffle and repeat"
 msgstr "stokka og endurtaka"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:20
+#: data/io.bassi.Amberol.metainfo.xml.in.in:20
 msgid "MPRIS integration"
 msgstr "MPRIS-samþætting"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:41
+#: data/io.bassi.Amberol.metainfo.xml.in.in:48
+#: data/io.bassi.Amberol.metainfo.xml.in.in:50
 msgid "Emmanuele Bassi"
 msgstr "Emmanuele Bassi"
+
+#: src/gtk/playback-control.blp:21
+msgid "Play the Previous Song"
+msgstr "Spila fyrra lag"
+
+#: src/gtk/playback-control.blp:28
+msgctxt "a11y"
+msgid "Skip backwards"
+msgstr "Stökkva til baka"
+
+#: src/gtk/playback-control.blp:36
+msgid "Toggle Play"
+msgstr "Víxla afspilun af/á"
+
+#: src/gtk/playback-control.blp:44
+msgctxt "a11y"
+msgid "Toggle play"
+msgstr "Víxla afspilun af/á"
+
+#: src/gtk/playback-control.blp:52
+msgid "Play the Next Song"
+msgstr "Spila næsta lag"
+
+#: src/gtk/playback-control.blp:59
+msgctxt "a11y"
+msgid "Skip forward"
+msgstr "Stökkva áfram"
+
+#: src/gtk/playback-control.blp:79
+msgid "Toggle Playlist"
+msgstr "Víxla spilunarlista af/á"
+
+#: src/gtk/playback-control.blp:86
+msgctxt "a11y"
+msgid "Toggle playlist"
+msgstr "Víxla spilunarlista af/á"
+
+#: src/gtk/playback-control.blp:94
+msgid "Shuffle the Playlist"
+msgstr "Stokka spilunarlista"
+
+#: src/gtk/playback-control.blp:97
+msgctxt "a11y"
+msgid "Shuffle"
+msgstr "Stokka"
+
+#: src/gtk/playback-control.blp:116
+msgid "Enable Repeat"
+msgstr "Virkja endurtekningu"
+
+#: src/gtk/playback-control.blp:123
+msgctxt "a11y"
+msgid "Repeat"
+msgstr "Endurtaka"
+
+#: src/gtk/playback-control.blp:133
+msgid "Main Menu"
+msgstr "Aðalvalmynd"
+
+#: src/gtk/playback-control.blp:141
+msgctxt "a11y"
+msgid "Primary menu"
+msgstr "Meginvalmynd"
+
+#: src/gtk/playback-control.blp:152
+msgid "Copy"
+msgstr "Afrita"
+
+#: src/gtk/playback-control.blp:157
+#| msgid "Open File"
+msgid "Open Directory"
+msgstr "Opna möppu"
+
+#: src/gtk/playback-control.blp:164
+msgid "Add _Song"
+msgstr "_Bæta við lagi"
+
+#: src/gtk/playback-control.blp:169
+msgid "Add _Folder"
+msgstr "Bæta við mö_ppu"
+
+#: src/gtk/playback-control.blp:174
+msgid "Clear"
+msgstr "Hreinsa"
+
+#: src/gtk/playback-control.blp:181
+msgid "_Match Cover Art"
+msgstr "Sa_msvara umslagsmynd"
+
+#: src/gtk/playback-control.blp:186
+msgid "_Background Playback"
+msgstr "_Afspilun i bakgrunni"
+
+#: src/gtk/playback-control.blp:193
+msgid "_ReplayGain"
+msgstr "_ReplayGain styrkjöfnun"
+
+#: src/gtk/playback-control.blp:196
+msgctxt "replaygain-menu"
+msgid "_Album"
+msgstr "_Albúm"
+
+#: src/gtk/playback-control.blp:202
+msgctxt "replaygain-menu"
+msgid "_Song"
+msgstr "_Lag"
+
+#: src/gtk/playback-control.blp:208
+msgctxt "replaygain-menu"
+msgid "_Disabled"
+msgstr "_Óvirk"
+
+#: src/gtk/playback-control.blp:217
+msgid "_Keyboard Shortcuts"
+msgstr "Flýtily_klar"
+
+#: src/gtk/playback-control.blp:222
+msgid "_About Amberol"
+msgstr "_Um Amberol"
+
+#: src/gtk/playback-control.blp:227
+msgid "_Quit"
+msgstr "_Hætta"
+
+#: src/gtk/playlist-view.blp:16
+msgid "Search Songs in the Playlist"
+msgstr "Leita að lögum í spilunarlistanum"
+
+#: src/gtk/playlist-view.blp:25
+msgid "Playlist"
+msgstr "Spilunarlisti"
+
+#: src/gtk/playlist-view.blp:47
+msgid "Close the Playlist"
+msgstr "Loka spilunarlistanum"
+
+#: src/gtk/playlist-view.blp:55
+msgid "Select Songs in the Playlist"
+msgstr "Velja lög í spilunarlistanum"
+
+#: src/gtk/playlist-view.blp:62
+msgid "Search songs"
+msgstr "Leita að lögum"
+
+#: src/gtk/playlist-view.blp:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "Leit"
+
+#: src/gtk/playlist-view.blp:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "Slá inn leitarorð fyrir leit"
+
+#: src/gtk/playlist-view.blp:110
+msgid "Select All Songs"
+msgstr "Velja öll lög"
+
+#: src/gtk/playlist-view.blp:123
+msgid "Remove Selected Songs"
+msgstr "Fjarlægja valin lög"
+
+#: src/gtk/queue-row.blp:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "Engin umslagsmynd tiltæk"
+
+#: src/gtk/queue-row.blp:81
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "Í spilun"
+
+#: src/gtk/shortcuts-dialog.blp:10
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Almennt"
+
+#: src/gtk/shortcuts-dialog.blp:13
+msgctxt "shortcut window"
+msgid "Toggle primary menu"
+msgstr "Víxla aðalvalmynd af/á"
+
+#: src/gtk/shortcuts-dialog.blp:18
+msgctxt "shortcut window"
+msgid "Copy song details to the clipboard"
+msgstr "Afrita valinn texta á klippispjald"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Show shortcuts"
+msgstr "Sýna flýtilykla"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Loka forriti"
+
+#: src/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "Playlist"
+msgstr "Spilunarlisti"
+
+#: src/gtk/shortcuts-dialog.blp:37
+msgctxt "shortcut window"
+msgid "Add a song to the playlist"
+msgstr "Bæta lagi á spilunarlista"
+
+#: src/gtk/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Add a folder to the playlist"
+msgstr "Bæta möppu á spilunarlista"
+
+#: src/gtk/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Clear the playlist"
+msgstr "Hreinsa spilunarlistann"
+
+#: src/gtk/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Toggle the playlist pane"
+msgstr "Víxla spilunarlistaspjaldi af/á"
+
+#: src/gtk/shortcuts-dialog.blp:57
+#| msgctxt "shortcut window"
+#| msgid "Clear the playlist"
+msgctxt "shortcut window"
+msgid "Search the playlist"
+msgstr "Leita í spilunarlistanum"
+
+#: src/gtk/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Toggle shuffling songs"
+msgstr "Víxla stokkun laga af/á"
+
+#: src/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Afspilun"
+
+#: src/gtk/shortcuts-dialog.blp:71
+msgctxt "shortcut window"
+msgid "Toggle play/pause"
+msgstr "Víxla á milli Spila/Bíða"
+
+#: src/gtk/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Previous song"
+msgstr "Fyrra lag"
+
+#: src/gtk/shortcuts-dialog.blp:81
+msgctxt "shortcut window"
+msgid "Next song"
+msgstr "Næsta lag"
+
+#: src/gtk/shortcuts-dialog.blp:86
+msgctxt "shortcut window"
+msgid "Seek backwards in the current song"
+msgstr "Leita afturábak í þessu lagi"
+
+#: src/gtk/shortcuts-dialog.blp:91
+msgctxt "shortcut window"
+msgid "Seek forward in the current song"
+msgstr "Leita áfram í þessu lagi"
+
+#: src/gtk/window.blp:15
+msgid "Drop a song to add it to the playlist"
+msgstr "Slepptu lagi til að bæta því í biðröðina"
+
+#: src/gtk/window.blp:39
+msgid ""
+"Select a file or a folder, or drag files from your file manager to the "
+"application window to add songs to the playlist"
+msgstr ""
+"Veldu skrá eða möppu, eða dragðu skrár úr skráastjóranum þínum yfir á "
+"forritsgluggann til að bæta lögum á spilunarlistann"
+
+#: src/gtk/window.blp:48
+msgid "Restore Playlist"
+msgstr "Endurstilla spilunarlista"
+
+#: src/gtk/window.blp:58
+msgid "Add Folder"
+msgstr "Bæta við möppu"
+
+#: src/gtk/window.blp:67
+msgid "Add Song"
+msgstr "Bæta við lagi"
+
+#: src/gtk/window.blp:128
+msgctxt "a11y"
+msgid "Elapsed time"
+msgstr "Liðinn tími"
+
+#: src/gtk/window.blp:142
+msgctxt "a11y"
+msgid "Remaining time"
+msgstr "Tími eftir"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/application.rs:243
+msgid "translator-credits"
+msgstr "Sveinn í Felli, sv1@fellsnet.is"
+
+#: src/application.rs:255
+msgid "Amberol needs to run in the background to play music"
+msgstr "Amberol þarf að keyra í bakgrunni til að geta spilað tónlist"
 
 #: src/audio/inhibit_controller.rs:40
 msgid "Playback in progress"
 msgstr "Afspilun í gangi"
 
-#: src/audio/song.rs:328
+#: src/audio/song.rs:341
 msgid "Unknown artist"
 msgstr "Óþekktur flytjandi"
 
-#: src/audio/song.rs:335
+#: src/audio/song.rs:348
 msgid "Unknown title"
 msgstr "Óþekktur titill"
 
-#: src/audio/song.rs:342
+#: src/audio/song.rs:355
 msgid "Unknown album"
 msgstr "Óþekktur diskur"
 
-#: src/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Almennt"
+#: src/cover_picture.rs:75
+msgid "Cover image"
+msgstr "Umslagsmynd"
 
-#: src/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Toggle primary menu"
-msgstr "Víxla aðalvalmynd af/á"
+#: src/playback_control.rs:115
+#| msgctxt "a11y"
+#| msgid "Repeat"
+msgid "Do Not Repeat"
+msgstr "Ekki endurtaka"
 
-#: src/gtk/help-overlay.ui:20
-msgctxt "shortcut window"
-msgid "Copy song details to the clipboard"
-msgstr "Afrita valinn texta á klippispjald"
-
-#: src/gtk/help-overlay.ui:26
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Birta flýtilykla"
-
-#: src/gtk/help-overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Loka forriti"
-
-#: src/gtk/help-overlay.ui:40
-msgctxt "shortcut window"
-msgid "Playlist"
-msgstr "Spilunarlisti"
-
-#: src/gtk/help-overlay.ui:43
-msgctxt "shortcut window"
-msgid "Add a song to the playlist"
-msgstr "Bæta lagi á spilunarlista"
-
-#: src/gtk/help-overlay.ui:49
-msgctxt "shortcut window"
-msgid "Add a folder to the playlist"
-msgstr "Bæta möppu á spilunarlista"
-
-#: src/gtk/help-overlay.ui:55
-msgctxt "shortcut window"
-msgid "Clear the playlist"
-msgstr "Hreinsa spilunarlistann"
-
-#: src/gtk/help-overlay.ui:61
-msgctxt "shortcut window"
-msgid "Toggle the playlist pane"
-msgstr "Víxla spilunarlistaspjaldi af/á"
-
-#: src/gtk/help-overlay.ui:67
-msgctxt "shortcut window"
-msgid "Toggle shuffling songs"
-msgstr "Víxla stokkun laga af/á"
-
-#: src/gtk/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Playback"
-msgstr "Afspilun"
-
-#: src/gtk/help-overlay.ui:78
-msgctxt "shortcut window"
-msgid "Toggle Play/Pause"
-msgstr "Víxla á milli Spila/Bíða"
-
-#: src/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Previous song"
-msgstr "Fyrra lag"
-
-#: src/gtk/help-overlay.ui:90
-msgctxt "shortcut window"
-msgid "Next song"
-msgstr "Næsta lag"
-
-#: src/gtk/help-overlay.ui:96
-msgctxt "shortcut window"
-msgid "Seek backwards in the current song"
-msgstr "Leita afturábak í þessu lagi"
-
-#: src/gtk/help-overlay.ui:102
-msgctxt "shortcut window"
-msgid "Seek forward in the current song"
-msgstr "Leita áfram í þessu lagi"
-
-#: src/gtk/playback-control.ui:30
-msgctxt "a11y"
-msgid "Elapsed time"
-msgstr "Liðinn tími"
-
-#: src/gtk/playback-control.ui:42
-msgctxt "a11y"
-msgid "Remaining time"
-msgstr "Tími eftir"
-
-#: src/gtk/playback-control.ui:64
-msgid "Play the Previous Song"
-msgstr "Spila fyrra lag"
-
-#: src/gtk/playback-control.ui:69
-msgctxt "a11y"
-msgid "Skip backwards"
-msgstr "Stökkva til baka"
-
-#: src/gtk/playback-control.ui:78
-msgid "Toggle Play"
-msgstr "Víxla afspilun af/á"
-
-#: src/gtk/playback-control.ui:84
-msgctxt "a11y"
-msgid "Toggle play"
-msgstr "Víxla afspilun af/á"
-
-#: src/gtk/playback-control.ui:93
-msgid "Play the Next Song"
-msgstr "Spila næsta lag"
-
-#: src/gtk/playback-control.ui:98
-msgctxt "a11y"
-msgid "Skip forward"
-msgstr "Stökkva áfram"
-
-#: src/gtk/playback-control.ui:121
-msgid "Toggle Playlist"
-msgstr "Víxla spilunarlista af/á"
-
-#: src/gtk/playback-control.ui:126
-msgctxt "a11y"
-msgid "Toggle playlist"
-msgstr "Víxla spilunarlista af/á"
-
-#: src/gtk/playback-control.ui:135
-msgid "Shuffle the Playlist"
-msgstr "Stokka spilunarlista"
-
-#: src/gtk/playback-control.ui:137
-msgctxt "a11y"
-msgid "Shuffle"
-msgstr "Stokka"
-
-#: src/gtk/playback-control.ui:156 src/playback_control.rs:153
-msgid "Enable Repeat"
-msgstr "Virkja endurtekningu"
-
-#: src/gtk/playback-control.ui:161
-msgctxt "a11y"
-msgid "Repeat"
-msgstr "Endurtaka"
-
-#: src/gtk/playback-control.ui:172
-msgid "Main Menu"
-msgstr "Aðalvalmynd"
-
-#: src/gtk/playback-control.ui:177
-msgctxt "a11y"
-msgid "Primary menu"
-msgstr "Meginvalmynd"
-
-#: src/gtk/playback-control.ui:193
-msgid "Copy"
-msgstr "Afrita"
-
-#: src/gtk/playback-control.ui:199
-msgid "Add _Song"
-msgstr "_Bæta við lagi"
-
-#: src/gtk/playback-control.ui:203
-msgid "Add _Folder"
-msgstr "Bæta við mö_ppu"
-
-#: src/gtk/playback-control.ui:207
-msgid "Clear"
-msgstr "Hreinsa"
-
-#: src/gtk/playback-control.ui:213
-msgid "_Match Cover Art"
-msgstr "Sa_msvara umslagsmynd"
-
-#: src/gtk/playback-control.ui:219
-msgid "_ReplayGain"
-msgstr "_ReplayGain styrkjöfnun"
-
-#: src/gtk/playback-control.ui:221
-msgid "_Album"
-msgstr "_Albúm"
-
-#: src/gtk/playback-control.ui:226
-msgid "_Track"
-msgstr "_Lag"
-
-#: src/gtk/playback-control.ui:231
-msgid "_Off"
-msgstr "Slö_kkt"
-
-#: src/gtk/playback-control.ui:239
-msgid "_Keyboard Shortcuts"
-msgstr "Flýtily_klar"
-
-#: src/gtk/playback-control.ui:243
-msgid "_About Amberol"
-msgstr "_Um Amberol"
-
-#: src/gtk/playback-control.ui:247
-msgid "_Quit"
-msgstr "_Hætta"
-
-#: src/gtk/playlist-view.ui:19
-msgid "Playlist"
-msgstr "Spilunarlisti"
-
-#: src/gtk/playlist-view.ui:49
-msgid "Search Songs in the Playlist"
-msgstr "Leita að lögum í spilunarlistanum"
-
-#: src/gtk/playlist-view.ui:61
-msgid "Select Songs in the Playlist"
-msgstr "Velja lög í spilunarlistanum"
-
-#: src/gtk/playlist-view.ui:74
-msgid "Close the Playlist"
-msgstr "Loka spilunarlistanum"
-
-#: src/gtk/playlist-view.ui:135
-msgid "Select All Songs"
-msgstr "Velja öll lög"
-
-#: src/gtk/playlist-view.ui:148
-msgid "Remove Selected Songs"
-msgstr "Fjarlægja valin lög"
-
-#: src/gtk/window.ui:12
-msgid "Drop a song to add it to the queue"
-msgstr "Slepptu lagi til að bæta því í biðröðina"
-
-#: src/gtk/window.ui:49
-msgid ""
-"Select a file or a folder, or drag files from your file manager to the "
-"application window to add songs to the playlist"
-msgstr ""
-"Veldu skrá eða möppu, eða dragðu skrár úr skráastjóranum þínum yfir á"
-" forritsgluggann til að bæta lögum á spilunarlistann"
-
-#: src/gtk/window.ui:58
-msgid "Add Folder"
-msgstr "Bæta við möppu"
-
-#: src/gtk/window.ui:68
-msgid "Add File"
-msgstr "Bæta við skrá"
-
-#: src/application.rs:181
-msgid "Plays music and nothing else"
-msgstr "Spilar tónlist og ekkert annað"
-
-#. Translators: Replace "translator-credits" with your names, one name per line
-#: src/application.rs:188
-msgid "translator-credits"
-msgstr "Sveinn í Felli, sv1@fellsnet.is"
-
-#: src/playback_control.rs:157
-msgid "Repeat All Tracks"
+#: src/playback_control.rs:119
+msgid "Repeat All Songs"
 msgstr "Endurtaka öll lög"
 
-#: src/playback_control.rs:161
-msgid "Repeat the Current Track"
+#: src/playback_control.rs:123
+msgid "Repeat the Current Song"
 msgstr "Endurtaka núverandi lag"
 
-#: src/window.rs:409
-msgid "_Add Song"
-msgstr "Bæt_a við lagi"
-
-#: src/window.rs:410 src/window.rs:450
-msgid "_Cancel"
-msgstr "_Hætta við"
-
-#: src/window.rs:412
-msgid "Open File"
-msgstr "Opna skrá"
-
-#: src/window.rs:419
+#: src/window.rs:149
 msgid "Audio files"
 msgstr "Hljóðskrár"
 
-#: src/window.rs:428 src/window.rs:1276
+#: src/window.rs:159
+msgid "_Add Song"
+msgstr "Bæt_a við lagi"
+
+#: src/window.rs:163
+msgid "Open File"
+msgstr "Opna skrá"
+
+#: src/window.rs:168 src/window.rs:190 src/window.rs:1487
 msgid "Unable to access files"
 msgstr "Gat ekki fengið aðgang að skrám"
 
-#: src/window.rs:449
+#: src/window.rs:182
 msgid "_Add Folder"
 msgstr "Bæt_a við möppu"
 
-#: src/window.rs:452
+#: src/window.rs:185
 msgid "Open Folder"
 msgstr "Opna möppu"
 
-#: src/window.rs:463
-msgid "Unable to access folders"
-msgstr "Gat ekki fengið aðgang að möppum"
-
-#: src/window.rs:475
+#: src/window.rs:512
 msgid "No available song found"
 msgstr "Ekkert tiltækt lag fannst"
 
-#: src/window.rs:523
+#: src/window.rs:574
 msgid "No songs found"
 msgstr "Engin lög fundust"
 
-#: src/window.rs:549
+#: src/window.rs:607
 msgid "Added a new song"
 msgstr "Bætti við nýju lagi"
 
-#: src/window.rs:550
+#: src/window.rs:608
 msgid "Play"
 msgstr "Spila"
 
 #. Translators: the `{}` must be left unmodified;
 #. it will be expanded to the number of songs added
 #. to the playlist
-#: src/window.rs:559
+#: src/window.rs:617
+#, rust-format
 msgid "Added one song"
 msgid_plural "Added {} songs"
 msgstr[0] "Bætti við einu lagi"
 msgstr[1] "Bætti við {} lögum"
 
-#: src/window.rs:1012
+#: src/window.rs:1247
 msgid "Unable to access dropped files"
 msgstr "Gat ekki fengið aðgang að slepptum skrám"
 
-#: src/window.rs:1106
+#: src/window.rs:1341
+#, rust-format
 msgid "{} minute"
 msgid_plural "{} minutes"
 msgstr[0] "{} mínúta"
 msgstr[1] "{} mínútur"
 
-#: src/window.rs:1117
+#: src/window.rs:1352
+#, rust-format
 msgid "{hours} hour {minutes} remaining"
 msgid_plural "{hours} hours {minutes} remaining"
 msgstr[0] "{hours} klukkustund {minutes} eftir"
@@ -432,19 +486,21 @@ msgstr[1] "{hours} klukkustundir {minutes} eftir"
 #. Translators: the '{}' must be left unmodified, and
 #. it will be replaced by the number of minutes remaining
 #. in the playlist
-#: src/window.rs:1127
+#: src/window.rs:1362
+#, rust-format
 msgid "{} minute remaining"
 msgid_plural "{} minutes remaining"
 msgstr[0] "{} mínúta eftir"
 msgstr[1] "{} mínútur eftir"
 
-#: src/window.rs:1256
+#: src/window.rs:1466
 msgid "No song selected"
 msgstr "Ekkert lag valið"
 
 #. Translators: The '{}' must be left unmodified, and
 #. it is expanded to the number of songs selected
-#: src/window.rs:1261
+#: src/window.rs:1471
+#, rust-format
 msgid "{} song selected"
 msgid_plural "{} songs selected"
 msgstr[0] "{} lag valið"
@@ -453,14 +509,33 @@ msgstr[1] "{} lög valin"
 #. Translators: `{title}` and `{artist}` must be left
 #. untranslated; they will expand to the title and
 #. artist of the currently playing song, respectively
-#: src/window.rs:1314
+#: src/window.rs:1527
+#, rust-format
 msgid "Currently playing “{title}” by “{artist}”"
 msgstr "Er núna að spila “{title}” með “{artist}”"
 
-#: src/window.rs:1360
-msgid "Amberol needs to run in the background to play music"
-msgstr "Amberol þarf að keyra í bakgrunni til að geta spilað tónlist"
+#: src/window.rs:1564
+#| msgid "Unable to access folders"
+msgid "Unable to open folder"
+msgstr "Get ekki ekki opnað möppu"
 
-#: src/window.rs:1373
-msgid "Amberol cannot run in the background"
-msgstr "Amberol getur ekki keyrt í bakgrunni"
+#~ msgid "_Track"
+#~ msgstr "_Lag"
+
+#~ msgid "_Off"
+#~ msgstr "Slö_kkt"
+
+#~ msgid "Add File"
+#~ msgstr "Bæta við skrá"
+
+#~ msgid "Plays music and nothing else"
+#~ msgstr "Spilar tónlist og ekkert annað"
+
+#~ msgid "Repeat All Tracks"
+#~ msgstr "Endurtaka öll lög"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Hætta við"
+
+#~ msgid "Amberol cannot run in the background"
+#~ msgstr "Amberol getur ekki keyrt í bakgrunni"

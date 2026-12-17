@@ -2,41 +2,42 @@
 # Copyright (C) 2022 amberol's COPYRIGHT HOLDER
 # This file is distributed under the same license as the amberol package.
 # Daniel Mustieles <daniel.mustieles@gmail.com>, 2022-2023.
+# Julián Villodre <jvillodrede@gmail.com>, 2024-2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: amberol main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/issues\n"
-"POT-Creation-Date: 2023-05-23 19:06+0000\n"
-"PO-Revision-Date: 2023-08-22 13:47+0200\n"
-"Last-Translator: Daniel Mustieles <daniel.mustieles@gmail.com>\n"
-"Language-Team: Spanish - Spain <gnome-es-list@gnome.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/-/issues/\n"
+"POT-Creation-Date: 2025-08-10 07:48+0000\n"
+"PO-Revision-Date: 2025-08-10 11:36+0200\n"
+"Last-Translator: Julián Villodre <jvillodrede@gmail.com>\n"
+"Language-Team: es_ES\n"
 "Language: es_ES\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"X-Generator: Gtranslator 45.alpha0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 48.0\n"
 
-#: data/io.bassi.Amberol.desktop.in.in:3
-#: data/io.bassi.Amberol.appdata.xml.in.in:6
+#: data/io.bassi.Amberol.desktop.in.in:2
+#: data/io.bassi.Amberol.metainfo.xml.in.in:6
 msgid "Amberol"
 msgstr "Amberol"
 
-#: data/io.bassi.Amberol.desktop.in.in:4
+#: data/io.bassi.Amberol.desktop.in.in:3
 msgid "Music Player"
 msgstr "Reproductor de música"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/io.bassi.Amberol.desktop.in.in:12
+#: data/io.bassi.Amberol.desktop.in.in:11
 msgid "music;player;media;audio;playlist;"
 msgstr "música;sonido;reproductor;medio;lista;reproducción;"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:7
+#: data/io.bassi.Amberol.metainfo.xml.in.in:7
 msgid "Plays music, and nothing else"
 msgstr "Reproducir música y nada más"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:9
+#: data/io.bassi.Amberol.metainfo.xml.in.in:9
 msgid ""
 "Amberol is a music player with no delusions of grandeur. If you just want to "
 "play music available on your local system then Amberol is the music player "
@@ -46,31 +47,31 @@ msgstr ""
 "reproducir música disponible en su sistema local Amberol es el reproductor "
 "que estaba buscando."
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:14
+#: data/io.bassi.Amberol.metainfo.xml.in.in:14
 msgid "Current features:"
 msgstr "Características actuales"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:16
+#: data/io.bassi.Amberol.metainfo.xml.in.in:16
 msgid "adaptive UI"
 msgstr "IU adaptativa"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:17
+#: data/io.bassi.Amberol.metainfo.xml.in.in:17
 msgid "UI recoloring using the album art"
 msgstr "Colorear la IU usando el diseño del álbum"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:18
+#: data/io.bassi.Amberol.metainfo.xml.in.in:18
 msgid "drag and drop support to queue songs"
 msgstr "soporte de arrastrar y soltar para añadir canciones a la cola"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:19
+#: data/io.bassi.Amberol.metainfo.xml.in.in:19
 msgid "shuffle and repeat"
 msgstr "mezclar y repetir"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:20
+#: data/io.bassi.Amberol.metainfo.xml.in.in:20
 msgid "MPRIS integration"
 msgstr "Integración con MPRIS"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:42
+#: data/io.bassi.Amberol.metainfo.xml.in.in:48
 msgid "Emmanuele Bassi"
 msgstr "Emmanuele Bassi"
 
@@ -78,15 +79,15 @@ msgstr "Emmanuele Bassi"
 msgid "Playback in progress"
 msgstr "Reproducción en progreso"
 
-#: src/audio/song.rs:325
+#: src/audio/song.rs:317
 msgid "Unknown artist"
 msgstr "Artista desconocido"
 
-#: src/audio/song.rs:332
+#: src/audio/song.rs:324
 msgid "Unknown title"
 msgstr "Título desconocido"
 
-#: src/audio/song.rs:339
+#: src/audio/song.rs:331
 msgid "Unknown album"
 msgstr "Álbum desconocido"
 
@@ -242,86 +243,114 @@ msgstr "Menú primario"
 msgid "Copy"
 msgstr "Copiar"
 
-#: src/gtk/playback-control.ui:157
+#: src/gtk/playback-control.ui:155
+msgid "Open Directory"
+msgstr "Abrir carpeta"
+
+#: src/gtk/playback-control.ui:161
 msgid "Add _Song"
 msgstr "_Añadir canción"
 
-#: src/gtk/playback-control.ui:161
+#: src/gtk/playback-control.ui:165
 msgid "Add _Folder"
 msgstr "Añadir ca_rpeta"
 
-#: src/gtk/playback-control.ui:165
+#: src/gtk/playback-control.ui:169
 msgid "Clear"
 msgstr "Limpiar"
 
-#: src/gtk/playback-control.ui:171
+#: src/gtk/playback-control.ui:175
 msgid "_Match Cover Art"
 msgstr "_Coincidir con diseño de portada"
 
-#: src/gtk/playback-control.ui:175
+#: src/gtk/playback-control.ui:179
 msgid "_Background Playback"
 msgstr "_Reproducción en segundo plano"
 
-#: src/gtk/playback-control.ui:181
+#: src/gtk/playback-control.ui:185
 msgid "_ReplayGain"
 msgstr "_Reproducir otra vez"
 
-#: src/gtk/playback-control.ui:183
+#: src/gtk/playback-control.ui:187
 msgctxt "replaygain-menu"
 msgid "_Album"
 msgstr "_Álbum"
 
-#: src/gtk/playback-control.ui:188
+#: src/gtk/playback-control.ui:192
 msgctxt "replaygain-menu"
 msgid "_Song"
 msgstr "_Canción"
 
-#: src/gtk/playback-control.ui:193
+#: src/gtk/playback-control.ui:197
 msgctxt "replaygain-menu"
 msgid "_Disabled"
 msgstr "_Desactivado"
 
-#: src/gtk/playback-control.ui:201
+#: src/gtk/playback-control.ui:205
 msgid "_Keyboard Shortcuts"
 msgstr "Atajos del _teclado"
 
-#: src/gtk/playback-control.ui:205
+#: src/gtk/playback-control.ui:209
 msgid "_About Amberol"
 msgstr "Acerca _de Amberol"
 
-#: src/gtk/playback-control.ui:209
+#: src/gtk/playback-control.ui:213
 msgid "_Quit"
 msgstr "_Salir"
 
-#: src/gtk/playlist-view.ui:19
-msgid "Playlist"
-msgstr "Lista de reproducción"
-
-#: src/gtk/playlist-view.ui:49
+#: src/gtk/playlist-view.ui:14
 msgid "Search Songs in the Playlist"
 msgstr "Buscar canciones en la lista de reproducción"
 
-#: src/gtk/playlist-view.ui:61
-msgid "Select Songs in the Playlist"
-msgstr "Seleccionar canciones en la lista de reproducción"
+#: src/gtk/playlist-view.ui:24
+msgid "Playlist"
+msgstr "Lista de reproducción"
 
-#: src/gtk/playlist-view.ui:74
+#: src/gtk/playlist-view.ui:46
 msgid "Close the Playlist"
 msgstr "Cerrar la lista de reproducción"
 
-#: src/gtk/playlist-view.ui:135
+#: src/gtk/playlist-view.ui:54
+msgid "Select Songs in the Playlist"
+msgstr "Seleccionar canciones en la lista de reproducción"
+
+#: src/gtk/playlist-view.ui:63
+msgid "Search songs"
+msgstr "Buscar canciones"
+
+#: src/gtk/playlist-view.ui:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "Buscar"
+
+#: src/gtk/playlist-view.ui:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "Escriba para buscar canciones"
+
+#: src/gtk/playlist-view.ui:113
 msgid "Select All Songs"
 msgstr "Seleccionar todas las canciones"
 
-#: src/gtk/playlist-view.ui:148
+#: src/gtk/playlist-view.ui:126
 msgid "Remove Selected Songs"
 msgstr "Quitar las canciones seleccionadas"
 
-#: src/gtk/window.ui:12
+#: src/gtk/queue-row.ui:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "No hay una portada disponible"
+
+#: src/gtk/queue-row.ui:84
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "Sonando ahora mismo"
+
+#: src/gtk/window.ui:13
 msgid "Drop a song to add it to the playlist"
 msgstr "Suelte una canción para añadirla a la cola"
 
-#: src/gtk/window.ui:49
+#: src/gtk/window.ui:43
 msgid ""
 "Select a file or a folder, or drag files from your file manager to the "
 "application window to add songs to the playlist"
@@ -330,36 +359,42 @@ msgstr ""
 "archivos a la ventana de la aplicación para añadir canciones a la lista de "
 "reproducción"
 
-#: src/gtk/window.ui:58
+#: src/gtk/window.ui:52
 msgid "Restore Playlist"
 msgstr "Restaurar lista de reproducción"
 
-#: src/gtk/window.ui:68
+#: src/gtk/window.ui:62
 msgid "Add Folder"
 msgstr "Añadir carpeta"
 
-#: src/gtk/window.ui:77
+#: src/gtk/window.ui:71
 msgid "Add Song"
 msgstr "Añadir canción"
 
-#: src/gtk/window.ui:161
+#: src/gtk/window.ui:148
 msgctxt "a11y"
 msgid "Elapsed time"
 msgstr "Tiempo transcurrido"
 
-#: src/gtk/window.ui:173
+#: src/gtk/window.ui:160
 msgctxt "a11y"
 msgid "Remaining time"
 msgstr "Tiempo restante"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/application.rs:229
+#: src/application.rs:243
 msgid "translator-credits"
-msgstr "Daniel Mustieles <daniel.mustieles@gmail.com>, 2022 - 2023"
+msgstr ""
+"Julián Villodre <jvillodrede@gmail.com>, 2024 - 2025\n"
+"Daniel Mustieles <daniel.mustieles@gmail.com>, 2022 - 2023"
 
-#: src/application.rs:241
+#: src/application.rs:255
 msgid "Amberol needs to run in the background to play music"
 msgstr "Amberol debe ejecutarse en segundo plano para reproducir música"
+
+#: src/cover_picture.rs:75
+msgid "Cover image"
+msgstr "Imagen de portada"
 
 #: src/playback_control.rs:118
 msgid "Repeat All Songs"
@@ -369,66 +404,66 @@ msgstr "Repetir todas las canciones"
 msgid "Repeat the Current Song"
 msgstr "Repetir la canción actual"
 
-#: src/window.rs:432
+#: src/window.rs:149
 msgid "Audio files"
 msgstr "Archivos de sonido"
 
-#: src/window.rs:437
+#: src/window.rs:159
 msgid "_Add Song"
 msgstr "_Añadir canción"
 
-#: src/window.rs:440
+#: src/window.rs:163
 msgid "Open File"
 msgstr "Abrir archivo"
 
-#: src/window.rs:445 src/window.rs:465 src/window.rs:1365
+#: src/window.rs:168 src/window.rs:190 src/window.rs:1482
 msgid "Unable to access files"
 msgstr "No se puede acceder a los archivos"
 
-#: src/window.rs:457
+#: src/window.rs:182
 msgid "_Add Folder"
 msgstr "Añadir ca_rpeta"
 
-#: src/window.rs:459
+#: src/window.rs:185
 msgid "Open Folder"
 msgstr "Abrir carpeta"
 
-#: src/window.rs:482
+#: src/window.rs:508
 msgid "No available song found"
 msgstr "No hay ninguna canción disponible"
 
-#: src/window.rs:539
+#: src/window.rs:569
 msgid "No songs found"
 msgstr "No se han encontrado canciones"
 
-#: src/window.rs:569
+#: src/window.rs:602
 msgid "Added a new song"
 msgstr "Se ha añadido una canción nueva"
 
-#: src/window.rs:570
+#: src/window.rs:603
 msgid "Play"
 msgstr "Reproducir"
 
 #. Translators: the `{}` must be left unmodified;
 #. it will be expanded to the number of songs added
 #. to the playlist
-#: src/window.rs:579
+#: src/window.rs:612
 msgid "Added one song"
 msgid_plural "Added {} songs"
 msgstr[0] "Se ha añadido una canción"
 msgstr[1] "Se han añadido {} canciones"
 
-#: src/window.rs:1129
+#: src/window.rs:1242
 msgid "Unable to access dropped files"
 msgstr "No se puede acceder a los archivos que ha soltado"
 
-#: src/window.rs:1223
+#: src/window.rs:1336
 msgid "{} minute"
 msgid_plural "{} minutes"
 msgstr[0] "{} minuto"
 msgstr[1] "{} minutos"
 
-#: src/window.rs:1234
+#: src/window.rs:1347
 msgid "{hours} hour {minutes} remaining"
 msgid_plural "{hours} hours {minutes} remaining"
 msgstr[0] "Queda {hours} hora {minutes}"
@@ -437,19 +472,19 @@ msgstr[1] "Quedan {hours} horas {minutes}"
 #. Translators: the '{}' must be left unmodified, and
 #. it will be replaced by the number of minutes remaining
 #. in the playlist
-#: src/window.rs:1244
+#: src/window.rs:1357
 msgid "{} minute remaining"
 msgid_plural "{} minutes remaining"
 msgstr[0] "Queda {} minuto"
 msgstr[1] "Quedan {} minutos"
 
-#: src/window.rs:1344
+#: src/window.rs:1461
 msgid "No song selected"
 msgstr "Ninguna canción seleccionada"
 
 #. Translators: The '{}' must be left unmodified, and
 #. it is expanded to the number of songs selected
-#: src/window.rs:1349
+#: src/window.rs:1466
 msgid "{} song selected"
 msgid_plural "{} songs selected"
 msgstr[0] "{} canción seleccionada"
@@ -458,9 +493,13 @@ msgstr[1] "{} canciones seleccionadas"
 #. Translators: `{title}` and `{artist}` must be left
 #. untranslated; they will expand to the title and
 #. artist of the currently playing song, respectively
-#: src/window.rs:1403
+#: src/window.rs:1522
 msgid "Currently playing “{title}” by “{artist}”"
 msgstr "Reproduciendo actualmente «{title}» de «{artist}»"
+
+#: src/window.rs:1559
+msgid "Unable to open folder"
+msgstr "No se puede abrir la carpeta"
 
 #~ msgid "_Track"
 #~ msgstr "_Pista"
@@ -473,9 +512,6 @@ msgstr "Reproduciendo actualmente «{title}» de «{artist}»"
 
 #~ msgid "_Cancel"
 #~ msgstr "C_ancelar"
-
-#~ msgid "Unable to access folders"
-#~ msgstr "No se puede acceder a las carpetas"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Songs Queue"

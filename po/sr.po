@@ -2,337 +2,345 @@
 # Copyright @ 2022 amberol's COPYRIGHT HOLDER
 # This file is distributed under the same license as the amberol package.
 # Мирослав Николић <miroslavnikolic@rocketmail.com>, 2022-2023.
+# Марко Костић <marko.m.kostic@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: amberol main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/issues\n"
-"POT-Creation-Date: 2023-02-22 13:07+0000\n"
-"PO-Revision-Date: 2023-03-07 06:42+0100\n"
-"Last-Translator: Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/-/issues/\n"
+"POT-Creation-Date: 2026-03-29 14:16+0000\n"
+"PO-Revision-Date: 2026-03-30 11:12+0200\n"
+"Last-Translator: Марко М. Костић <marko.m.kostic@gmail.com>\n"
 "Language-Team: Serbian <gnome-sr@googlegroups.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1? 3 : n%10==1 && n%100!=11 ? 0 : "
-"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2\n"
+"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Poedit 3.9\n"
 
-#: data/io.bassi.Amberol.desktop.in.in:3
-#: data/io.bassi.Amberol.appdata.xml.in.in:6
+#: data/io.bassi.Amberol.desktop.in.in:2
+#: data/io.bassi.Amberol.metainfo.xml.in.in:6
 msgid "Amberol"
 msgstr "Амберол"
 
-#: data/io.bassi.Amberol.desktop.in.in:4
+#: data/io.bassi.Amberol.desktop.in.in:3
 msgid "Music Player"
 msgstr "Програм за пуштање музике"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/io.bassi.Amberol.desktop.in.in:12
+#: data/io.bassi.Amberol.desktop.in.in:11
 msgid "music;player;media;audio;playlist;"
 msgstr "музика;пуштач;медија;аудио;списак;music;player;media;audio;playlist;"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:7
+#: data/io.bassi.Amberol.metainfo.xml.in.in:7
 msgid "Plays music, and nothing else"
 msgstr "Пушта музику, и ништа друго"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:9
+#: data/io.bassi.Amberol.metainfo.xml.in.in:9
 msgid ""
 "Amberol is a music player with no delusions of grandeur. If you just want to "
 "play music available on your local system then Amberol is the music player "
 "you are looking for."
 msgstr ""
-"Амберол је програм за пуштање музике без разочарења о увећању. Ако желите "
+"Амберол је програм за пуштање музике без разочарења о величини. Ако желите "
 "само да пуштате музику доступну на вашем локалном систему тада је Амберол "
 "програм за пуштање музике који тражите."
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:14
+#: data/io.bassi.Amberol.metainfo.xml.in.in:14
 msgid "Current features:"
 msgstr "Текуће могућности:"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:16
+#: data/io.bassi.Amberol.metainfo.xml.in.in:16
 msgid "adaptive UI"
 msgstr "прилагодљиво корисничко сучеље"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:17
+#: data/io.bassi.Amberol.metainfo.xml.in.in:17
 msgid "UI recoloring using the album art"
-msgstr "пребојавање сучеља помоћу уметничког албума"
+msgstr "Обојавање сучеља бојом омота албума"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:18
+#: data/io.bassi.Amberol.metainfo.xml.in.in:18
 msgid "drag and drop support to queue songs"
 msgstr "подршка превлачења и убацивања за стављање песама у ред"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:19
+#: data/io.bassi.Amberol.metainfo.xml.in.in:19
 msgid "shuffle and repeat"
 msgstr "мешање и понављање"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:20
+#: data/io.bassi.Amberol.metainfo.xml.in.in:20
 msgid "MPRIS integration"
 msgstr "МПРИС обједињавање"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:42
+#: data/io.bassi.Amberol.metainfo.xml.in.in:48
 msgid "Emmanuele Bassi"
 msgstr "Емануеле Баси"
 
-#: src/audio/inhibit_controller.rs:40
-msgid "Playback in progress"
-msgstr "Пуштање је у току"
-
-#: src/audio/song.rs:337
-msgid "Unknown artist"
-msgstr "Непознат извођач"
-
-#: src/audio/song.rs:344
-msgid "Unknown title"
-msgstr "Непознат наслов"
-
-#: src/audio/song.rs:351
-msgid "Unknown album"
-msgstr "Непознат албум"
-
-#: src/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Опште"
-
-#: src/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Toggle primary menu"
-msgstr "Окида главни изборник"
-
-#: src/gtk/help-overlay.ui:20
-msgctxt "shortcut window"
-msgid "Copy song details to the clipboard"
-msgstr "Умножава податке о песми у оставу"
-
-#: src/gtk/help-overlay.ui:26
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
-msgctxt "shortcut window"
-msgid "Show shortcuts"
-msgstr "Приказује пречице"
-
-#: src/gtk/help-overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Излази из програма"
-
-#: src/gtk/help-overlay.ui:40
-msgctxt "shortcut window"
-msgid "Playlist"
-msgstr "Списак песама"
-
-#: src/gtk/help-overlay.ui:43
-msgctxt "shortcut window"
-msgid "Add a song to the playlist"
-msgstr "Додаје песму на списак"
-
-#: src/gtk/help-overlay.ui:49
-msgctxt "shortcut window"
-msgid "Add a folder to the playlist"
-msgstr "Додаје фасциклу на списак песама"
-
-#: src/gtk/help-overlay.ui:55
-msgctxt "shortcut window"
-msgid "Clear the playlist"
-msgstr "Чисти списак песама"
-
-#: src/gtk/help-overlay.ui:61
-msgctxt "shortcut window"
-msgid "Toggle the playlist pane"
-msgstr "Окида површ списка песама"
-
-#: src/gtk/help-overlay.ui:67
-msgctxt "shortcut window"
-msgid "Toggle shuffling songs"
-msgstr "Окида мешање песама"
-
-#: src/gtk/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Playback"
-msgstr "Пушта песму"
-
-#: src/gtk/help-overlay.ui:78
-#| msgctxt "shortcut window"
-#| msgid "Toggle Play/Pause"
-msgctxt "shortcut window"
-msgid "Toggle play/pause"
-msgstr "Окида пуштање/паузирање"
-
-#: src/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Previous song"
-msgstr "Претходна песма"
-
-#: src/gtk/help-overlay.ui:90
-msgctxt "shortcut window"
-msgid "Next song"
-msgstr "Следећа песма"
-
-#: src/gtk/help-overlay.ui:96
-msgctxt "shortcut window"
-msgid "Seek backwards in the current song"
-msgstr "Премотава уназад у текућој песми"
-
-#: src/gtk/help-overlay.ui:102
-msgctxt "shortcut window"
-msgid "Seek forward in the current song"
-msgstr "Премотава унапред у текућој песми"
-
-#: src/gtk/playback-control.ui:35
-msgctxt "a11y"
-msgid "Elapsed time"
-msgstr "Протекло време"
-
-#: src/gtk/playback-control.ui:47
-msgctxt "a11y"
-msgid "Remaining time"
-msgstr "Преостало време"
-
-#: src/gtk/playback-control.ui:69
+#: src/gtk/playback-control.blp:21
 msgid "Play the Previous Song"
-msgstr "Пусти претходну песму"
+msgstr "Пустите претходну песму"
 
-#: src/gtk/playback-control.ui:74
+#: src/gtk/playback-control.blp:28
 msgctxt "a11y"
 msgid "Skip backwards"
-msgstr "Премотај унназад"
+msgstr "Премотајте уназад"
 
-#: src/gtk/playback-control.ui:83
+#: src/gtk/playback-control.blp:36
 msgid "Toggle Play"
-msgstr "Окини пуштање"
+msgstr "Окините пуштање"
 
-#: src/gtk/playback-control.ui:89
+#: src/gtk/playback-control.blp:44
 msgctxt "a11y"
 msgid "Toggle play"
 msgstr "Окините пуштање"
 
-#: src/gtk/playback-control.ui:98
+#: src/gtk/playback-control.blp:52
 msgid "Play the Next Song"
-msgstr "Пусти следећу песму"
+msgstr "Пустите следећу песму"
 
-#: src/gtk/playback-control.ui:103
+#: src/gtk/playback-control.blp:59
 msgctxt "a11y"
 msgid "Skip forward"
 msgstr "Премотајте унапред"
 
-#: src/gtk/playback-control.ui:126
+#: src/gtk/playback-control.blp:79
 msgid "Toggle Playlist"
-msgstr "Окини списак песама"
+msgstr "Окините списак песама"
 
-#: src/gtk/playback-control.ui:131
+#: src/gtk/playback-control.blp:86
 msgctxt "a11y"
 msgid "Toggle playlist"
 msgstr "Окините списак песама"
 
-#: src/gtk/playback-control.ui:140
+#: src/gtk/playback-control.blp:94
 msgid "Shuffle the Playlist"
 msgstr "Измешајте списак песама"
 
-#: src/gtk/playback-control.ui:142
+#: src/gtk/playback-control.blp:97
 msgctxt "a11y"
 msgid "Shuffle"
 msgstr "Измешај"
 
-#: src/gtk/playback-control.ui:161 src/playback_control.rs:153
+#: src/gtk/playback-control.blp:116
 msgid "Enable Repeat"
-msgstr "Укључи понављање"
+msgstr "Укључите понављање"
 
-#: src/gtk/playback-control.ui:166
+#: src/gtk/playback-control.blp:123
 msgctxt "a11y"
 msgid "Repeat"
 msgstr "Понављај"
 
-#: src/gtk/playback-control.ui:177
+#: src/gtk/playback-control.blp:133
 msgid "Main Menu"
 msgstr "Главни изборник"
 
-#: src/gtk/playback-control.ui:183
+#: src/gtk/playback-control.blp:141
 msgctxt "a11y"
 msgid "Primary menu"
 msgstr "Главни изборник"
 
-#: src/gtk/playback-control.ui:199
+#: src/gtk/playback-control.blp:152
 msgid "Copy"
-msgstr "Умножите"
+msgstr "Умножи"
 
-#: src/gtk/playback-control.ui:205
+#: src/gtk/playback-control.blp:157
+msgid "Open Directory"
+msgstr "Отвори фасциклу"
+
+#: src/gtk/playback-control.blp:164
 msgid "Add _Song"
 msgstr "Додај _песму"
 
-#: src/gtk/playback-control.ui:209
+#: src/gtk/playback-control.blp:169
 msgid "Add _Folder"
 msgstr "Додај _фасциклу"
 
-#: src/gtk/playback-control.ui:213
+#: src/gtk/playback-control.blp:174
 msgid "Clear"
 msgstr "Очисти"
 
-#: src/gtk/playback-control.ui:219
+#: src/gtk/playback-control.blp:181
 msgid "_Match Cover Art"
-msgstr "_Поклопи слику омота"
+msgstr "_Боја као слика омота"
 
-#: src/gtk/playback-control.ui:223
+#: src/gtk/playback-control.blp:186
 msgid "_Background Playback"
-msgstr "Пуштање у _позадини"
+msgstr "Пуштај у _позадини"
 
-#: src/gtk/playback-control.ui:229
+#: src/gtk/playback-control.blp:193
 msgid "_ReplayGain"
-msgstr "_Појачај понављање"
+msgstr "_Појачање понављања"
 
-#: src/gtk/playback-control.ui:231
+#: src/gtk/playback-control.blp:196
+msgctxt "replaygain-menu"
 msgid "_Album"
 msgstr "_Албум"
 
-#: src/gtk/playback-control.ui:236
-msgid "_Track"
-msgstr "_Нумера"
+#: src/gtk/playback-control.blp:202
+msgctxt "replaygain-menu"
+msgid "_Song"
+msgstr "_Песма"
 
-#: src/gtk/playback-control.ui:241
-msgid "_Off"
-msgstr "_Искључи"
+#: src/gtk/playback-control.blp:208
+msgctxt "replaygain-menu"
+msgid "_Disabled"
+msgstr "_Искључено"
 
-#: src/gtk/playback-control.ui:249
+#: src/gtk/playback-control.blp:217
 msgid "_Keyboard Shortcuts"
 msgstr "_Пречице тастатуре"
 
-#: src/gtk/playback-control.ui:253
+#: src/gtk/playback-control.blp:222
 msgid "_About Amberol"
 msgstr "_О Амберолу"
 
-#: src/gtk/playback-control.ui:257
+#: src/gtk/playback-control.blp:227
 msgid "_Quit"
 msgstr "_Изађи"
 
-#: src/gtk/playlist-view.ui:19
-msgid "Playlist"
-msgstr "списак песама"
-
-#: src/gtk/playlist-view.ui:49
+#: src/gtk/playlist-view.blp:16
 msgid "Search Songs in the Playlist"
 msgstr "Тражите песме на списку песама"
 
-#: src/gtk/playlist-view.ui:61
-msgid "Select Songs in the Playlist"
-msgstr "Изаберите песме на списку песама"
+#: src/gtk/playlist-view.blp:25
+msgid "Playlist"
+msgstr "Списак песама"
 
-#: src/gtk/playlist-view.ui:74
+#: src/gtk/playlist-view.blp:47
 msgid "Close the Playlist"
 msgstr "Затворите списак песама"
 
-#: src/gtk/playlist-view.ui:135
+#: src/gtk/playlist-view.blp:55
+msgid "Select Songs in the Playlist"
+msgstr "Изаберите песме са списка песама"
+
+#: src/gtk/playlist-view.blp:62
+msgid "Search songs"
+msgstr "Тражите песме"
+
+#: src/gtk/playlist-view.blp:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "Тражи"
+
+#: src/gtk/playlist-view.blp:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "Укуцајте да потражите песму"
+
+#: src/gtk/playlist-view.blp:110
 msgid "Select All Songs"
 msgstr "Изабери све песме"
 
-#: src/gtk/playlist-view.ui:148
+#: src/gtk/playlist-view.blp:123
 msgid "Remove Selected Songs"
 msgstr "Уклони изабране песме"
 
-#: src/gtk/window.ui:12
-msgid "Drop a song to add it to the queue"
-msgstr "Убаците песму да је додате у ред"
+#: src/gtk/queue-row.blp:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "Омот није доступан"
 
-#: src/gtk/window.ui:49
+#: src/gtk/queue-row.blp:81
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "Тренутно пуштам"
+
+#: src/gtk/shortcuts-dialog.blp:10
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Опште"
+
+#: src/gtk/shortcuts-dialog.blp:13
+msgctxt "shortcut window"
+msgid "Toggle primary menu"
+msgstr "Окида главни изборник"
+
+#: src/gtk/shortcuts-dialog.blp:18
+msgctxt "shortcut window"
+msgid "Copy song details to the clipboard"
+msgstr "Умножава податке о песми у оставу"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Show shortcuts"
+msgstr "Приказује пречице"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Излази из програма"
+
+#: src/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "Playlist"
+msgstr "Списак песама"
+
+#: src/gtk/shortcuts-dialog.blp:37
+msgctxt "shortcut window"
+msgid "Add a song to the playlist"
+msgstr "Додаје песму на списак"
+
+#: src/gtk/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Add a folder to the playlist"
+msgstr "Додаје фасциклу на списак песама"
+
+#: src/gtk/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Clear the playlist"
+msgstr "Чисти списак песама"
+
+#: src/gtk/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Toggle the playlist pane"
+msgstr "Окида површ списка песама"
+
+#: src/gtk/shortcuts-dialog.blp:57
+msgctxt "shortcut window"
+msgid "Search the playlist"
+msgstr "Претражи списак песама"
+
+#: src/gtk/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Toggle shuffling songs"
+msgstr "Окида мешање песама"
+
+#: src/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Пушта песму"
+
+#: src/gtk/shortcuts-dialog.blp:71
+msgctxt "shortcut window"
+msgid "Toggle play/pause"
+msgstr "Окида пуштање/паузирање"
+
+#: src/gtk/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Previous song"
+msgstr "Претходна песма"
+
+#: src/gtk/shortcuts-dialog.blp:81
+msgctxt "shortcut window"
+msgid "Next song"
+msgstr "Следећа песма"
+
+#: src/gtk/shortcuts-dialog.blp:86
+msgctxt "shortcut window"
+msgid "Seek backwards in the current song"
+msgstr "Премотава уназад у текућој песми"
+
+#: src/gtk/shortcuts-dialog.blp:91
+msgctxt "shortcut window"
+msgid "Seek forward in the current song"
+msgstr "Премотава унапред у текућој песми"
+
+#: src/gtk/window.blp:15
+msgid "Drop a song to add it to the playlist"
+msgstr "Убаците песму да је додате на списак"
+
+#: src/gtk/window.blp:39
 msgid ""
 "Select a file or a folder, or drag files from your file manager to the "
 "application window to add songs to the playlist"
@@ -340,115 +348,142 @@ msgstr ""
 "Изаберите датотеку или фасциклу, или превуците датотеке из вашег управника "
 "датотека до прозора програма да додате песме на списак песама"
 
-#: src/gtk/window.ui:58
-#| msgid "Toggle Playlist"
+#: src/gtk/window.blp:48
 msgid "Restore Playlist"
 msgstr "Врати списак песама"
 
-#: src/gtk/window.ui:68
+#: src/gtk/window.blp:58
 msgid "Add Folder"
 msgstr "Додај фасциклу"
 
-#: src/gtk/window.ui:77
-#| msgid "_Add Song"
+#: src/gtk/window.blp:67
 msgid "Add Song"
 msgstr "Додај песму"
 
+#: src/gtk/window.blp:128
+msgctxt "a11y"
+msgid "Elapsed time"
+msgstr "Протекло време"
+
+#: src/gtk/window.blp:142
+msgctxt "a11y"
+msgid "Remaining time"
+msgstr "Преостало време"
+
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/application.rs:233
+#: src/application.rs:243
 msgid "translator-credits"
 msgstr ""
-"\"Мирослав Николић <miroslavnikolic@rocketmail.com>\\n\"\n"
-"\"\\n\"\n"
-"\"Prevod.org — превод на српски језик.\""
+"Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
+"Марко Костић <marko.m.kostic@gmail.com>\n"
+"Превод на српски језик https://гном.срб"
 
-#: src/application.rs:247
+#: src/application.rs:255
 msgid "Amberol needs to run in the background to play music"
 msgstr "Амберол мора да ради у позадини да би пуштао музику"
 
-#: src/playback_control.rs:157
-msgid "Repeat All Tracks"
-msgstr "Понови све нумере"
+#: src/audio/inhibit_controller.rs:40
+msgid "Playback in progress"
+msgstr "Пуштање је у току"
 
-#: src/playback_control.rs:161
-msgid "Repeat the Current Track"
-msgstr "Понови текућу нумеру"
+#: src/audio/song.rs:339
+msgid "Unknown artist"
+msgstr "Непознат извођач"
 
-#: src/window.rs:397
-msgid "_Add Song"
-msgstr "_Додај песму"
+#: src/audio/song.rs:346
+msgid "Unknown title"
+msgstr "Непознат наслов"
 
-#: src/window.rs:398 src/window.rs:438
-msgid "_Cancel"
-msgstr "_Откажи"
+#: src/audio/song.rs:353
+msgid "Unknown album"
+msgstr "Непознат албум"
 
-#: src/window.rs:400
-msgid "Open File"
-msgstr "Отвори датотеку"
+#: src/cover_picture.rs:75
+msgid "Cover image"
+msgstr "Слика омота"
 
-#: src/window.rs:407
+#: src/playback_control.rs:115
+msgid "Do Not Repeat"
+msgstr "Без понављања"
+
+#: src/playback_control.rs:119
+msgid "Repeat All Songs"
+msgstr "Поновите све песме"
+
+#: src/playback_control.rs:123
+msgid "Repeat the Current Song"
+msgstr "Поновите текућу нумеру"
+
+#: src/window.rs:149
 msgid "Audio files"
 msgstr "Аудио датотеке"
 
-#: src/window.rs:416 src/window.rs:1306
+#: src/window.rs:159
+msgid "_Add Song"
+msgstr "_Додај песму"
+
+#: src/window.rs:163
+msgid "Open File"
+msgstr "Отворите датотеку"
+
+#: src/window.rs:168 src/window.rs:190 src/window.rs:1487
 msgid "Unable to access files"
 msgstr "Не могу да приступим датотекама"
 
-#: src/window.rs:437
+#: src/window.rs:182
 msgid "_Add Folder"
 msgstr "_Додај фасциклу"
 
-#: src/window.rs:440
+#: src/window.rs:185
 msgid "Open Folder"
 msgstr "Отворите фасциклу"
 
-#: src/window.rs:451
-msgid "Unable to access folders"
-msgstr "Не могу да приступим фасциклама"
-
-#: src/window.rs:469
+#: src/window.rs:512
 msgid "No available song found"
-msgstr "Нисам нашао доступних песама"
+msgstr "Нема доступних песама"
 
-#: src/window.rs:526
+#: src/window.rs:574
 msgid "No songs found"
-msgstr "Нисам нашао ниједну песму"
+msgstr "Нисам нашао ни једну песму"
 
-#: src/window.rs:556
+#: src/window.rs:607
 msgid "Added a new song"
 msgstr "Додата је нова песма"
 
-#: src/window.rs:557
+#: src/window.rs:608
 msgid "Play"
 msgstr "Пусти"
 
 #. Translators: the `{}` must be left unmodified;
 #. it will be expanded to the number of songs added
 #. to the playlist
-#: src/window.rs:566
+#: src/window.rs:617
+#, rust-format
 msgid "Added one song"
 msgid_plural "Added {} songs"
 msgstr[0] "Додата је {} песма"
 msgstr[1] "Додате су {} песме"
 msgstr[2] "Додато је {} песама"
-msgstr[3] "Додата је једна песма"
+msgstr[3] "Додата је {} песма"
 
-#: src/window.rs:1056
+#: src/window.rs:1247
 msgid "Unable to access dropped files"
 msgstr "Не могу да приступим убаченим датотекама"
 
-#: src/window.rs:1149
+#: src/window.rs:1341
+#, rust-format
 msgid "{} minute"
 msgid_plural "{} minutes"
 msgstr[0] "{} минут"
 msgstr[1] "{} минута"
 msgstr[2] "{} минута"
-msgstr[3] "Један минут"
+msgstr[3] "{} минут"
 
-#: src/window.rs:1160
+#: src/window.rs:1352
+#, rust-format
 msgid "{hours} hour {minutes} remaining"
 msgid_plural "{hours} hours {minutes} remaining"
-msgstr[0] "Преостаје {} минут"
+msgstr[0] "Преостало време: {hours} {minutes}"
 msgstr[1] "Преостало време: {hours} {minutes}"
 msgstr[2] "Преостало време: {hours} {minutes}"
 msgstr[3] "Преостало време: {hours} {minutes}"
@@ -456,34 +491,53 @@ msgstr[3] "Преостало време: {hours} {minutes}"
 #. Translators: the '{}' must be left unmodified, and
 #. it will be replaced by the number of minutes remaining
 #. in the playlist
-#: src/window.rs:1170
+#: src/window.rs:1362
+#, rust-format
 msgid "{} minute remaining"
 msgid_plural "{} minutes remaining"
 msgstr[0] "Преостаје {} минут"
 msgstr[1] "Преостају {} минута"
 msgstr[2] "Преостаје {} минута"
-msgstr[3] "Преостаје један минут"
+msgstr[3] "Преостаје {} минут"
 
-#: src/window.rs:1286
+#: src/window.rs:1466
 msgid "No song selected"
-msgstr "Није изабрана ниједна песма"
+msgstr "Није изабрана ни једна песма"
 
 #. Translators: The '{}' must be left unmodified, and
 #. it is expanded to the number of songs selected
-#: src/window.rs:1291
+#: src/window.rs:1471
+#, rust-format
 msgid "{} song selected"
 msgid_plural "{} songs selected"
 msgstr[0] "Изабрана је {} песма"
 msgstr[1] "Изабране су {} песме"
 msgstr[2] "Изабрано је {} песама"
-msgstr[3] "Изабрана је једна песма"
+msgstr[3] "Изабрана је {} песма"
 
 #. Translators: `{title}` and `{artist}` must be left
 #. untranslated; they will expand to the title and
 #. artist of the currently playing song, respectively
-#: src/window.rs:1344
+#: src/window.rs:1527
+#, rust-format
 msgid "Currently playing “{title}” by “{artist}”"
 msgstr "Тренутно пуштам „{title}“ коју изводи {artist}"
+
+#: src/window.rs:1564
+msgid "Unable to open folder"
+msgstr "Не могу да отворим фасциклу"
+
+#~ msgid "_Track"
+#~ msgstr "_Нумера"
+
+#~ msgid "_Off"
+#~ msgstr "_Искључи"
+
+#~ msgid "Repeat All Tracks"
+#~ msgstr "Понови све нумере"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Откажи"
 
 #~ msgid "Add File"
 #~ msgstr "Додај датотеку"

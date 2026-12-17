@@ -63,6 +63,37 @@
     <control>touch</control>
   </recommends>
   <releases>
+    <release version="2026.1" date="2026-04-05">
+      <description>
+        <ul>
+          <li>Allow opening the containing folder of the current song</li>
+          <li>Fix various crashes</li>
+          <li>Handle playlist visibility better when loading or searching</li>
+          <li>Small quality of life improvements to the interface</li>
+          <li>Translation updates</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2025.1" date="2025-03-30">
+      <description>
+        <ul>
+          <li>Update the metadata parsing library</li>
+          <li>Release more resources when clearing the playlist</li>
+          <li>Translation updates</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2024.2" date="2024-10-25">
+      <description>
+        <ul>
+          <li>Check for more file names for external album covers</li>
+          <li>Update the MPRIS implementation for better conformance</li>
+          <li>Set the Music folder as the initial location when adding songs</li>
+          <li>Various style improvements</li>
+          <li>Translation updates</li>
+        </ul>
+      </description>
+    </release>
     <release version="2024.1" date="2024-09-21">
       <description>
         <p>New versioning scheme! Amberol has switched to a year/release version.</p>

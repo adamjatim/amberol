@@ -2,6 +2,70 @@
 
 All notable changes to this project will be documented in this file.
 
+## [unreleased]
+
+### Added
+
+### Changed
+
+### Fixed
+
+### Removed
+
+## [2026.1] - 2026-04-05
+
+### Changed
+
+- Update dependencies [!171, !184, !187]
+- Switch to Blueprint for UI definition files
+- Use AdwShortcutsDialog instead of GtkShortcutsWindow
+
+### Fixed
+
+- Allow opening the containing folder of the current song [#156]
+- Handle errors when parsing a cached waveform [#416]
+- Do not crash on folder enumeration [#417]
+- Show playlist when queuing songs [#232]
+- Show playlist when triggering a search [#424]
+- Add Ctrl+F to the keyboard shortcuts list [#423]
+- Fix wording of the repeat button tooltip [#326]
+
+## [2025.1] - 2025-03-30
+
+### Added
+
+- Add Malayalam translation
+- Add Slovak translation
+
+### Changed
+
+- Update dependencies [!176]
+- Documentation fixes [!174]
+- Require GTK 4.16 [!173]
+- Translation updates
+
+### Fixed
+
+- Clear the cover cache alongside the queue
+
+## [2024.2] - 2024-10-25
+
+### Added
+
+- Use folder.* filenames for cover art [#395]
+- Use `XDG_MUSIC_DIR` as the initial folder when adding songs [#373]
+
+### Changed
+
+- Replaced unmaintained mpris-player crate with mpris-server [!150]
+- Replaced deprecated gsteamer-player with gstreamer-play [!152]
+- Translation updates
+
+### Fixed
+
+- UI and CSS cleanups and improvements [!167]
+- Rename the appdata file [#279]
+
 ## [2024.1] - 2024-09-21
 
 ### Added

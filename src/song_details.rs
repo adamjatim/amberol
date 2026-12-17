@@ -4,6 +4,8 @@
 use adw::subclass::prelude::*;
 use gtk::{glib, prelude::*, CompositeTemplate};
 
+use crate::marquee::Marquee;
+
 mod imp {
     use super::*;
 
@@ -12,11 +14,11 @@ mod imp {
     pub struct SongDetails {
         // Template widgets
         #[template_child]
-        pub song_title_label: TemplateChild<gtk::Label>,
+        pub song_title_label: TemplateChild<Marquee>,
         #[template_child]
-        pub song_artist_label: TemplateChild<gtk::Label>,
+        pub song_artist_label: TemplateChild<Marquee>,
         #[template_child]
-        pub song_album_label: TemplateChild<gtk::Label>,
+        pub song_album_label: TemplateChild<Marquee>,
     }
 
     #[glib::object_subclass]
@@ -51,7 +53,8 @@ mod imp {
 
 glib::wrapper! {
     pub struct SongDetails(ObjectSubclass<imp::SongDetails>)
-        @extends gtk::Widget;
+        @extends gtk::Widget,
+        @implements gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget;
 }
 
 impl Default for SongDetails {
@@ -65,15 +68,15 @@ impl SongDetails {
         Self::default()
     }
 
-    pub fn artist_label(&self) -> gtk::Label {
+    pub fn artist_label(&self) -> Marquee {
         self.imp().song_artist_label.get()
     }
 
-    pub fn title_label(&self) -> gtk::Label {
+    pub fn title_label(&self) -> Marquee {
         self.imp().song_title_label.get()
     }
 
-    pub fn album_label(&self) -> gtk::Label {
+    pub fn album_label(&self) -> Marquee {
         self.imp().song_album_label.get()
     }
 }

@@ -74,8 +74,9 @@ impl Controller for WaveformGenerator {
         self.load_peaks();
     }
 
-    fn set_position(&self, _position: u64) {}
+    fn set_position(&self, _position: u64, _notify: bool) {}
     fn set_repeat_mode(&self, _mode: RepeatMode) {}
+    fn set_volume(&self, _volume: f64) {}
 }
 
 impl WaveformGenerator {
@@ -123,6 +124,26 @@ impl WaveformGenerator {
         self.notify("has-peaks");
     }
 
+    async fn load_peaks_cache(&self, cache: impl AsRef<std::path::Path>) {
+        let file = gio::File::for_path(&cache);
+        if let Ok((bytes, _tag)) = file.load_contents_future().await {
+            match serde_json::from_slice(&bytes[..]) {
+                Ok(p) => {
+                    debug!("Loaded cached waveform file");
+                    self.imp().peaks.replace(Some(p));
+                    self.notify("has-peaks");
+                }
+                Err(err) => {
+                    debug!("Could not parse cached waveform file: {}", err);
+                    self.generate_peaks();
+                }
+            }
+        } else {
+            debug!("Could not read cached waveform file");
+            self.generate_peaks();
+        }
+    }
+
     fn load_peaks(&self) {
         let song = match self.imp().song.borrow().as_ref() {
             Some(s) => s.clone(),
@@ -135,23 +156,12 @@ impl WaveformGenerator {
             cache.push("waveforms");
             cache.push(format!("{}.json", uuid));
 
-            let file = gio::File::for_path(&cache);
-            file.load_contents_async(
-                gio::Cancellable::NONE,
-                clone!(@strong self as this => move |res| {
-                    match res {
-                        Ok((bytes, _tag)) => {
-                            let p: Vec<(f64, f64)> = serde_json::from_slice(&bytes[..]).unwrap();
-                            this.imp().peaks.replace(Some(p));
-                            this.notify("has-peaks");
-                        }
-                        Err(err) => {
-                            debug!("Could not read waveform cache file: {}", err);
-                            this.generate_peaks();
-                        }
-                    }
-                }),
-            );
+            let ctx = glib::MainContext::default();
+            ctx.spawn_local(clone!(
+                #[weak(rename_to = this)]
+                self,
+                async move { this.load_peaks_cache(&cache).await }
+            ));
         }
     }
 
@@ -211,47 +221,60 @@ impl WaveformGenerator {
             .expect("Pipeline without bus. Shouldn't happen!");
 
         debug!("Adding bus watch");
-        let bus_watch = bus.add_watch_local(clone!(@weak self as this, @weak pipeline => @default-return glib::ControlFlow::Break, move |_, msg| {
-            use gst::MessageView;
+        let bus_watch = bus
+            .add_watch_local(clone!(
+                #[weak(rename_to = this)]
+                self,
+                #[weak]
+                pipeline,
+                #[upgrade_or]
+                glib::ControlFlow::Break,
+                move |_, msg| {
+                    use gst::MessageView;
 
-            match msg.view() {
-                MessageView::Eos(..) => {
-                    debug!("End of waveform stream");
-                    pipeline.set_state(gst::State::Null).expect("Unable to set 'null' state");
-                    // We're done
-                    this.imp().pipeline.replace(None);
-                    this.save_peaks();
-                    return glib::ControlFlow::Break;
-                }
-                MessageView::Error(err) => {
-                    warn!("Pipeline error: {:?}", err);
-                    pipeline.set_state(gst::State::Null).expect("Unable to set 'null' state");
-                    // We're done
-                    this.imp().pipeline.replace(None);
-                    this.save_peaks();
-                    return glib::ControlFlow::Break;
-                }
-                MessageView::Element(element) => {
-                    if let Some(s) = element.structure() {
-                        if s.has_name("level") {
-                            let peaks_array = s.get::<&glib::ValueArray>("peak").unwrap();
-                            let v1 = peaks_array[0].get::<f64>().unwrap();
-                            let v2 = peaks_array[1].get::<f64>().unwrap();
-                            // Normalize peaks between 0 and 1
-                            let peak1 = f64::powf(10.0, v1 / 20.0);
-                            let peak2 = f64::powf(10.0, v2 / 20.0);
-                            if let Some(ref mut peaks) = *this.imp().peaks.borrow_mut() {
-                                peaks.push((peak1, peak2));
+                    match msg.view() {
+                        MessageView::Eos(..) => {
+                            debug!("End of waveform stream");
+                            pipeline
+                                .set_state(gst::State::Null)
+                                .expect("Unable to set 'null' state");
+                            // We're done
+                            this.imp().pipeline.replace(None);
+                            this.save_peaks();
+                            return glib::ControlFlow::Break;
+                        }
+                        MessageView::Error(err) => {
+                            warn!("Pipeline error: {:?}", err);
+                            pipeline
+                                .set_state(gst::State::Null)
+                                .expect("Unable to set 'null' state");
+                            // We're done
+                            this.imp().pipeline.replace(None);
+                            this.save_peaks();
+                            return glib::ControlFlow::Break;
+                        }
+                        MessageView::Element(element) => {
+                            if let Some(s) = element.structure() {
+                                if s.has_name("level") {
+                                    let peaks_array = s.get::<&glib::ValueArray>("peak").unwrap();
+                                    let v1 = peaks_array[0].get::<f64>().unwrap();
+                                    let v2 = peaks_array[1].get::<f64>().unwrap();
+                                    // Normalize peaks between 0 and 1
+                                    let peak1 = f64::powf(10.0, v1 / 20.0);
+                                    let peak2 = f64::powf(10.0, v2 / 20.0);
+                                    if let Some(ref mut peaks) = *this.imp().peaks.borrow_mut() {
+                                        peaks.push((peak1, peak2));
+                                    }
+                                }
                             }
                         }
-                    }
-                }
-                _ => (),
-            };
+                        _ => (),
+                    };
 
-            glib::ControlFlow::Continue
-        }))
-        .expect("failed to add bus watch");
+                    glib::ControlFlow::Continue
+                }
+            ))
+            .expect("failed to add bus watch");
 
         match pipeline.set_state(gst::State::Playing) {
             Ok(_) => {

@@ -1,43 +1,43 @@
 # Amberol.
 # Copyright (C) 2022 Amberol COPYRIGHT HOLDER
 # This file is distributed under the same license as the Amberol package.
-# Danial Behzadi <dani.behzi@ubuntu.com>, 2022.
 # Seyed Eshag Moghim Shahidani <eshag094@gmail.com>, 2022.
 # Seyed Hosein Mousavi Fard <shmf.mosuavi1385@gmail.com>, 2022.
+# Danial Behzadi <dani.behzi@ubuntu.com>, 2022-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: amberol\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/issues\n"
-"POT-Creation-Date: 2023-04-24 22:31+0000\n"
-"PO-Revision-Date: 2023-04-25 04:04+0330\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/amberol/-/issues/\n"
+"POT-Creation-Date: 2026-07-08 19:26+0000\n"
+"PO-Revision-Date: 2026-08-08 02:08+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Farsi\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
-"X-Generator: Poedit 3.2.2\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.9\n"
 
-#: data/io.bassi.Amberol.desktop.in.in:3 data/io.bassi.Amberol.appdata.xml.in.in:6
+#: data/io.bassi.Amberol.desktop.in.in:2 data/io.bassi.Amberol.metainfo.xml.in.in:6
 msgid "Amberol"
 msgstr "امبرول"
 
-#: data/io.bassi.Amberol.desktop.in.in:4
+#: data/io.bassi.Amberol.desktop.in.in:3
 msgid "Music Player"
 msgstr "پخش‌کنندهٔ آهنگ"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/io.bassi.Amberol.desktop.in.in:12
+#: data/io.bassi.Amberol.desktop.in.in:11
 msgid "music;player;media;audio;playlist;"
 msgstr "music;player:media;موزیک;آهنگ;موسیقی;صدا;صوت;آوا;پخش‌کننده;رسانه;"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:7
+#: data/io.bassi.Amberol.metainfo.xml.in.in:7
 msgid "Plays music, and nothing else"
 msgstr "پخش آهنگ و هیچ چیز دیگر"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:9
+#: data/io.bassi.Amberol.metainfo.xml.in.in:9
 msgid ""
 "Amberol is a music player with no delusions of grandeur. If you just want to "
 "play music available on your local system then Amberol is the music player you "
@@ -46,283 +46,301 @@ msgstr ""
 "امبرول پخش‌کنندهٔ آهنگی بدون توهّم بزرگی است. اگر فقط می‌خواهید آهنگ‌های روی سامانهٔ "
 "محلیتان را پخش کنید، امبرول پخش‌کنندهٔ آهنگیست که دنبالش می‌گردید."
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:14
+#: data/io.bassi.Amberol.metainfo.xml.in.in:14
 msgid "Current features:"
 msgstr "ویژگی‌های کنونی:"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:16
+#: data/io.bassi.Amberol.metainfo.xml.in.in:16
 msgid "adaptive UI"
 msgstr "رابط کاربری تطبیقی"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:17
+#: data/io.bassi.Amberol.metainfo.xml.in.in:17
 msgid "UI recoloring using the album art"
 msgstr "تغییر رنگ رابط کاربری با استفاده از تصویر آلبوم"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:18
+#: data/io.bassi.Amberol.metainfo.xml.in.in:18
 msgid "drag and drop support to queue songs"
 msgstr "پشتیبانی از کشیدن و انداختن برای صف کردن آهنگ‌ها"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:19
+#: data/io.bassi.Amberol.metainfo.xml.in.in:19
 msgid "shuffle and repeat"
 msgstr "بُر زدن و تکرار"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:20
+#: data/io.bassi.Amberol.metainfo.xml.in.in:20
 msgid "MPRIS integration"
 msgstr "یکپارچگی MPRIS"
 
-#: data/io.bassi.Amberol.appdata.xml.in.in:42
+#: data/io.bassi.Amberol.metainfo.xml.in.in:48
+#: data/io.bassi.Amberol.metainfo.xml.in.in:50
 msgid "Emmanuele Bassi"
 msgstr "امانوئل باسی"
 
-#: src/audio/inhibit_controller.rs:40
-msgid "Playback in progress"
-msgstr "پخش در حال انجام"
-
-#: src/audio/song.rs:325
-msgid "Unknown artist"
-msgstr "هنرمند ناشناس"
-
-#: src/audio/song.rs:332
-msgid "Unknown title"
-msgstr "عنوان ناشناس"
-
-#: src/audio/song.rs:339
-msgid "Unknown album"
-msgstr "آلبوم ناشناس"
-
-#: src/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "عمومی"
-
-#: src/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Toggle primary menu"
-msgstr "تغییر وضعیت فهرست اصلی"
-
-#: src/gtk/help-overlay.ui:20
-msgctxt "shortcut window"
-msgid "Copy song details to the clipboard"
-msgstr "رونوشت جزییات آهنگ به تخته‌گیره"
-
-#: src/gtk/help-overlay.ui:26
-msgctxt "shortcut window"
-msgid "Show shortcuts"
-msgstr "نمایش میان‌برها"
-
-#: src/gtk/help-overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "خروج"
-
-#: src/gtk/help-overlay.ui:40
-msgctxt "shortcut window"
-msgid "Playlist"
-msgstr "سیاههٔ پخش"
-
-#: src/gtk/help-overlay.ui:43
-msgctxt "shortcut window"
-msgid "Add a song to the playlist"
-msgstr "افزودن آهنگ به سیاههٔ پخش"
-
-#: src/gtk/help-overlay.ui:49
-msgctxt "shortcut window"
-msgid "Add a folder to the playlist"
-msgstr "افزودن شاخه‌ای به سیاههٔ پخش"
-
-#: src/gtk/help-overlay.ui:55
-msgctxt "shortcut window"
-msgid "Clear the playlist"
-msgstr "پاک‌سازی سیاههٔ پخش"
-
-#: src/gtk/help-overlay.ui:61
-msgctxt "shortcut window"
-msgid "Toggle the playlist pane"
-msgstr "تغییر وضعیت قاب سیاههٔ پخش"
-
-#: src/gtk/help-overlay.ui:67
-msgctxt "shortcut window"
-msgid "Toggle shuffling songs"
-msgstr "تغییر وضعیت بُر زدن آهنگ‌ها"
-
-#: src/gtk/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Playback"
-msgstr "پخش"
-
-#: src/gtk/help-overlay.ui:78
-msgctxt "shortcut window"
-msgid "Toggle play/pause"
-msgstr "تغییر وضعیت پخش/مکث"
-
-#: src/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Previous song"
-msgstr "آهنگ پیشین"
-
-#: src/gtk/help-overlay.ui:90
-msgctxt "shortcut window"
-msgid "Next song"
-msgstr "آهنگ بعدی"
-
-#: src/gtk/help-overlay.ui:96
-msgctxt "shortcut window"
-msgid "Seek backwards in the current song"
-msgstr "عقب رفتن در آهنگ کنونی"
-
-#: src/gtk/help-overlay.ui:102
-msgctxt "shortcut window"
-msgid "Seek forward in the current song"
-msgstr "جلو رفتن در آهنگ کنونی"
-
-#: src/gtk/playback-control.ui:21
+#: src/gtk/playback-control.blp:21
 msgid "Play the Previous Song"
 msgstr "پخش آهنگ پیشین"
 
-#: src/gtk/playback-control.ui:26
+#: src/gtk/playback-control.blp:28
 msgctxt "a11y"
 msgid "Skip backwards"
 msgstr "پرش به عقب"
 
-#: src/gtk/playback-control.ui:35
+#: src/gtk/playback-control.blp:36
 msgid "Toggle Play"
 msgstr "تغییر وضعیت پخش"
 
-#: src/gtk/playback-control.ui:41
+#: src/gtk/playback-control.blp:44
 msgctxt "a11y"
 msgid "Toggle play"
 msgstr "تغییر وضعیت پخش"
 
-#: src/gtk/playback-control.ui:50
+#: src/gtk/playback-control.blp:52
 msgid "Play the Next Song"
 msgstr "پخش آهنگ بعدی"
 
-#: src/gtk/playback-control.ui:55
+#: src/gtk/playback-control.blp:59
 msgctxt "a11y"
 msgid "Skip forward"
 msgstr "پرش به جلو"
 
-#: src/gtk/playback-control.ui:78
+#: src/gtk/playback-control.blp:79
 msgid "Toggle Playlist"
 msgstr "تغییر وضعیت سیاههٔ پخش"
 
-#: src/gtk/playback-control.ui:83
+#: src/gtk/playback-control.blp:86
 msgctxt "a11y"
 msgid "Toggle playlist"
 msgstr "تغییر وضعیت سیاههٔ پخش"
 
-#: src/gtk/playback-control.ui:92
+#: src/gtk/playback-control.blp:94
 msgid "Shuffle the Playlist"
 msgstr "بُر زدن سیاههٔ پخش"
 
-#: src/gtk/playback-control.ui:94
+#: src/gtk/playback-control.blp:97
 msgctxt "a11y"
 msgid "Shuffle"
 msgstr "بُر زدن"
 
-#: src/gtk/playback-control.ui:113 src/playback_control.rs:114
+#: src/gtk/playback-control.blp:116
 msgid "Enable Repeat"
 msgstr "به‌کار انداختن تکرار"
 
-#: src/gtk/playback-control.ui:118
+#: src/gtk/playback-control.blp:123
 msgctxt "a11y"
 msgid "Repeat"
 msgstr "تکرار"
 
-#: src/gtk/playback-control.ui:129
+#: src/gtk/playback-control.blp:133
 msgid "Main Menu"
 msgstr "فهرست اصلی"
 
-#: src/gtk/playback-control.ui:135
+#: src/gtk/playback-control.blp:141
 msgctxt "a11y"
 msgid "Primary menu"
 msgstr "فهرست اصلی"
 
-#: src/gtk/playback-control.ui:151
+#: src/gtk/playback-control.blp:152
 msgid "Copy"
 msgstr "رونوشت"
 
-#: src/gtk/playback-control.ui:157
+#: src/gtk/playback-control.blp:157
+msgid "Open Directory"
+msgstr "گشودن شاخه"
+
+#: src/gtk/playback-control.blp:164
 msgid "Add _Song"
 msgstr "افزودن _آهنگ"
 
-#: src/gtk/playback-control.ui:161
+#: src/gtk/playback-control.blp:169
 msgid "Add _Folder"
 msgstr "افزودن _شاخه"
 
-#: src/gtk/playback-control.ui:165
+#: src/gtk/playback-control.blp:174
 msgid "Clear"
 msgstr "پاک‌سازی"
 
 # این متن یک دکمه برای فعال کردن اینکه از رنگ غالب تصویر جلد آهنگ به عنوان رنگ غالب برنامه استفاده شود، است.
-#: src/gtk/playback-control.ui:171
+#: src/gtk/playback-control.blp:181
 msgid "_Match Cover Art"
 msgstr "انطباق با تصویر جلد"
 
-#: src/gtk/playback-control.ui:175
+#: src/gtk/playback-control.blp:186
 msgid "_Background Playback"
 msgstr "_پخش در پس‌زمینه"
 
-#: src/gtk/playback-control.ui:181
+#: src/gtk/playback-control.blp:193
 msgid "_ReplayGain"
 msgstr "_بهرهٔ بازپخش"
 
-#: src/gtk/playback-control.ui:183
+#: src/gtk/playback-control.blp:196
 msgctxt "replaygain-menu"
 msgid "_Album"
 msgstr "آلبو_م"
 
-#: src/gtk/playback-control.ui:188
+#: src/gtk/playback-control.blp:202
 msgctxt "replaygain-menu"
 msgid "_Song"
 msgstr "آهن_گ"
 
-#: src/gtk/playback-control.ui:193
+#: src/gtk/playback-control.blp:208
 msgctxt "replaygain-menu"
 msgid "_Disabled"
 msgstr "_از کار افتاده"
 
-#: src/gtk/playback-control.ui:201
+#: src/gtk/playback-control.blp:217
 msgid "_Keyboard Shortcuts"
 msgstr "_میان‌برهای صفحه‌کلید"
 
-#: src/gtk/playback-control.ui:205
+#: src/gtk/playback-control.blp:222
 msgid "_About Amberol"
 msgstr "_دربارهٔ امبرول"
 
-#: src/gtk/playback-control.ui:209
+#: src/gtk/playback-control.blp:227
 msgid "_Quit"
 msgstr "_خروج"
 
-#: src/gtk/playlist-view.ui:19
-msgid "Playlist"
-msgstr "سیاههٔ پخش"
-
-#: src/gtk/playlist-view.ui:49
+#: src/gtk/playlist-view.blp:16
 msgid "Search Songs in the Playlist"
 msgstr "جست‌وجوی آهنگ‌های سیاههٔ پخش"
 
-#: src/gtk/playlist-view.ui:61
-msgid "Select Songs in the Playlist"
-msgstr "گزینش آهنگ‌های سیاههٔ پخش"
+#: src/gtk/playlist-view.blp:25
+msgid "Playlist"
+msgstr "سیاههٔ پخش"
 
-#: src/gtk/playlist-view.ui:74
+#: src/gtk/playlist-view.blp:47
 msgid "Close the Playlist"
 msgstr "بستن سیاههٔ پخش"
 
-#: src/gtk/playlist-view.ui:135
+#: src/gtk/playlist-view.blp:55
+msgid "Select Songs in the Playlist"
+msgstr "گزینش آهنگ‌های سیاههٔ پخش"
+
+#: src/gtk/playlist-view.blp:62
+msgid "Search songs"
+msgstr "جست‌وجوی آهنگ‌ها"
+
+#: src/gtk/playlist-view.blp:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "جست‌وجو"
+
+#: src/gtk/playlist-view.blp:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "نوشتن برای جست‌وجوی آهنگ‌ها"
+
+#: src/gtk/playlist-view.blp:110
 msgid "Select All Songs"
 msgstr "گزینش تمامی آهنگ‌ها"
 
-#: src/gtk/playlist-view.ui:148
+#: src/gtk/playlist-view.blp:123
 msgid "Remove Selected Songs"
 msgstr "برداشتن آهنگ‌های برگزیده"
 
-#: src/gtk/window.ui:12
+#: src/gtk/queue-row.blp:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "هیچ تصویر جلدی موجود نیست"
+
+#: src/gtk/queue-row.blp:81
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "در حال پخش"
+
+#: src/gtk/shortcuts-dialog.blp:10
+msgctxt "shortcut window"
+msgid "General"
+msgstr "عمومی"
+
+#: src/gtk/shortcuts-dialog.blp:13
+msgctxt "shortcut window"
+msgid "Toggle primary menu"
+msgstr "تغییر وضعیت فهرست اصلی"
+
+#: src/gtk/shortcuts-dialog.blp:18
+msgctxt "shortcut window"
+msgid "Copy song details to the clipboard"
+msgstr "رونوشت جزییات آهنگ به تخته‌گیره"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Show shortcuts"
+msgstr "نمایش میان‌برها"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "خروج"
+
+#: src/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "Playlist"
+msgstr "سیاههٔ پخش"
+
+#: src/gtk/shortcuts-dialog.blp:37
+msgctxt "shortcut window"
+msgid "Add a song to the playlist"
+msgstr "افزودن آهنگ به سیاههٔ پخش"
+
+#: src/gtk/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Add a folder to the playlist"
+msgstr "افزودن شاخه‌ای به سیاههٔ پخش"
+
+#: src/gtk/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Clear the playlist"
+msgstr "پاک‌سازی سیاههٔ پخش"
+
+#: src/gtk/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Toggle the playlist pane"
+msgstr "تغییر وضعیت قاب سیاههٔ پخش"
+
+#: src/gtk/shortcuts-dialog.blp:57
+msgctxt "shortcut window"
+msgid "Search the playlist"
+msgstr "جست‌وجوی سیاههٔ پخش"
+
+#: src/gtk/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Toggle shuffling songs"
+msgstr "تغییر وضعیت بُر زدن آهنگ‌ها"
+
+#: src/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "پخش"
+
+#: src/gtk/shortcuts-dialog.blp:71
+msgctxt "shortcut window"
+msgid "Toggle play/pause"
+msgstr "تغییر وضعیت پخش/مکث"
+
+#: src/gtk/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Previous song"
+msgstr "آهنگ پیشین"
+
+#: src/gtk/shortcuts-dialog.blp:81
+msgctxt "shortcut window"
+msgid "Next song"
+msgstr "آهنگ بعدی"
+
+#: src/gtk/shortcuts-dialog.blp:86
+msgctxt "shortcut window"
+msgid "Seek backwards in the current song"
+msgstr "عقب رفتن در آهنگ کنونی"
+
+#: src/gtk/shortcuts-dialog.blp:91
+msgctxt "shortcut window"
+msgid "Seek forward in the current song"
+msgstr "جلو رفتن در آهنگ کنونی"
+
+#: src/gtk/window.blp:15
 msgid "Drop a song to add it to the playlist"
 msgstr "انداختن آهنگ برای افزودنش به سیاههٔ پخش"
 
-#: src/gtk/window.ui:49
+#: src/gtk/window.blp:39
 msgid ""
 "Select a file or a folder, or drag files from your file manager to the "
 "application window to add songs to the playlist"
@@ -330,116 +348,135 @@ msgstr ""
 "برای افزودن آهنگ‌ها به سیاههٔ پخش، پرونده یا شاخه‌ای را گزیده یا پرونده‌ها را از "
 "مدیر پرونده‌تان به پنجرهٔ برنامه بکشید"
 
-#: src/gtk/window.ui:58
+#: src/gtk/window.blp:48
 msgid "Restore Playlist"
 msgstr "بازگردانی سیاههٔ پخش"
 
-#: src/gtk/window.ui:68
+#: src/gtk/window.blp:58
 msgid "Add Folder"
 msgstr "افزودن شاخه"
 
-#: src/gtk/window.ui:77
+#: src/gtk/window.blp:67
 msgid "Add Song"
 msgstr "افزودن آهنگ"
 
-#: src/gtk/window.ui:161
+#: src/gtk/window.blp:128
 msgctxt "a11y"
 msgid "Elapsed time"
 msgstr "زمان رفته"
 
-#: src/gtk/window.ui:173
+#: src/gtk/window.blp:142
 msgctxt "a11y"
 msgid "Remaining time"
 msgstr "زمان مانده"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/application.rs:227
+#: src/application.rs:243
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
 "سید حسین موسوی فرد <shmf.mousavi1385@gmail.com>\n"
 "سید اسحاق مقیم شهیدانی <eshagh094@gmail.com>"
 
-#: src/application.rs:239
+#: src/application.rs:255
 msgid "Amberol needs to run in the background to play music"
 msgstr "لازم است امبرول برای پخش آهنگ در پس‌زمینه اجرا شود"
 
-#: src/playback_control.rs:118
+#: src/audio/inhibit_controller.rs:40
+msgid "Playback in progress"
+msgstr "پخش در حال انجام"
+
+#: src/audio/song.rs:341
+msgid "Unknown artist"
+msgstr "هنرمند ناشناس"
+
+#: src/audio/song.rs:348
+msgid "Unknown title"
+msgstr "عنوان ناشناس"
+
+#: src/audio/song.rs:355
+msgid "Unknown album"
+msgstr "آلبوم ناشناس"
+
+#: src/cover_picture.rs:75
+msgid "Cover image"
+msgstr "تصویر جلد"
+
+#: src/playback_control.rs:115
+msgid "Do Not Repeat"
+msgstr "تکرار نشود"
+
+#: src/playback_control.rs:119
 msgid "Repeat All Songs"
 msgstr "تکرار تمامی آهنگ‌ها"
 
-#: src/playback_control.rs:122
+#: src/playback_control.rs:123
 msgid "Repeat the Current Song"
 msgstr "تکرار آهنگ کنونی"
 
-#: src/window.rs:403
-msgid "_Add Song"
-msgstr "_افزودن آهنگ"
-
-#: src/window.rs:404 src/window.rs:444
-msgid "_Cancel"
-msgstr "_لغو"
-
-#: src/window.rs:406
-msgid "Open File"
-msgstr "گشودن پرونده"
-
-#: src/window.rs:413
+#: src/window.rs:149
 msgid "Audio files"
 msgstr "پرونده‌های صوتی"
 
-#: src/window.rs:422 src/window.rs:1315
+#: src/window.rs:159
+msgid "_Add Song"
+msgstr "_افزودن آهنگ"
+
+#: src/window.rs:163
+msgid "Open File"
+msgstr "گشودن پرونده"
+
+#: src/window.rs:168 src/window.rs:190 src/window.rs:1487
 msgid "Unable to access files"
 msgstr "ناتوان در دسترسی به پرونده‌ها"
 
-#: src/window.rs:443
+#: src/window.rs:182
 msgid "_Add Folder"
 msgstr "_افزودن شاخه"
 
-#: src/window.rs:446
+#: src/window.rs:185
 msgid "Open Folder"
 msgstr "گشودن شاخه"
 
-#: src/window.rs:457
-msgid "Unable to access folders"
-msgstr "ناتوان در دسترسی به شاخه‌ها"
-
-#: src/window.rs:475
+#: src/window.rs:512
 msgid "No available song found"
 msgstr "هیچ آهنگی پیدا نشد"
 
-#: src/window.rs:532
+#: src/window.rs:574
 msgid "No songs found"
 msgstr "هیچ آهنگی پیدا نشد"
 
-#: src/window.rs:562
+#: src/window.rs:607
 msgid "Added a new song"
 msgstr "آهنگی جدید اضافه شد"
 
-#: src/window.rs:563
+#: src/window.rs:608
 msgid "Play"
 msgstr "پخش"
 
 #. Translators: the `{}` must be left unmodified;
 #. it will be expanded to the number of songs added
 #. to the playlist
-#: src/window.rs:572
+#: src/window.rs:617
+#, rust-format
 msgid "Added one song"
 msgid_plural "Added {} songs"
-msgstr[0] "{} آهنگ اضافه شد"
-msgstr[1] "۱ آهنگ اضافه شد"
+msgstr[0] "آهنگی اضافه شد"
+msgstr[1] "{} آهنگ اضافه شدند"
 
-#: src/window.rs:1062
+#: src/window.rs:1247
 msgid "Unable to access dropped files"
 msgstr "ناتوان در دسترسی به پرونده‌های انداخته"
 
-#: src/window.rs:1152
+#: src/window.rs:1341
+#, rust-format
 msgid "{} minute"
 msgid_plural "{} minutes"
 msgstr[0] "{} دقیقه"
-msgstr[1] "۱ دقیقه"
+msgstr[1] "{} دقیقه"
 
-#: src/window.rs:1163
+#: src/window.rs:1352
+#, rust-format
 msgid "{hours} hour {minutes} remaining"
 msgid_plural "{hours} hours {minutes} remaining"
 msgstr[0] "{hours} ساعت و {minutes} مانده"
@@ -448,30 +485,40 @@ msgstr[1] "{hours} ساعت و {minutes} مانده"
 #. Translators: the '{}' must be left unmodified, and
 #. it will be replaced by the number of minutes remaining
 #. in the playlist
-#: src/window.rs:1173
+#: src/window.rs:1362
+#, rust-format
 msgid "{} minute remaining"
 msgid_plural "{} minutes remaining"
 msgstr[0] "{} دقیقه مانده"
-msgstr[1] "۱ دقیقه مانده"
+msgstr[1] "{} دقیقه مانده"
 
-#: src/window.rs:1295
+#: src/window.rs:1466
 msgid "No song selected"
 msgstr "هیچ آهنگی گزیده نشده"
 
 #. Translators: The '{}' must be left unmodified, and
 #. it is expanded to the number of songs selected
-#: src/window.rs:1300
+#: src/window.rs:1471
+#, rust-format
 msgid "{} song selected"
 msgid_plural "{} songs selected"
 msgstr[0] "{} آهنگ گزیده شده"
-msgstr[1] "۱ آهنگ گزیده شده"
+msgstr[1] "{} آهنگ گزیده شده"
 
 #. Translators: `{title}` and `{artist}` must be left
 #. untranslated; they will expand to the title and
 #. artist of the currently playing song, respectively
-#: src/window.rs:1353
+#: src/window.rs:1527
+#, rust-format
 msgid "Currently playing “{title}” by “{artist}”"
 msgstr "در حال پخش «{title}» از «{artist}»"
+
+#: src/window.rs:1564
+msgid "Unable to open folder"
+msgstr "ناتوان در گشودن شاخه"
+
+#~ msgid "_Cancel"
+#~ msgstr "_لغو"
 
 #~ msgid "_Track"
 #~ msgstr "_قطعه"
